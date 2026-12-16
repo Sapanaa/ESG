@@ -1,0 +1,13 @@
+{
+  "n_rows": 2224266,
+  "n_non_null": 1157065,
+  "overall_missing_rate": 0.4798,
+  "duplicate_country_indicator_year_rows": 0,
+  "unknown_indicator_codes": [],
+  "unknown_country_codes": [],
+  "portugal_indicators_with_data": 191,
+  "portugal_indicators_total": 195,
+  "portugal_median_observed_years": 26.0,
+  "indicators_with_no_data_at_all": [],
+  "n_prototype_candidates": 144
+}

@@ -1,0 +1,215 @@
+iso3,country,region,income_group,n_observed,first_year,last_year,n_indicators
+ABW,Aruba,Latin America & Caribbean,High income,3205,1960,2025,78
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,4139,1960,2025,110
+AGO,Angola,Sub-Saharan Africa,Lower middle income,5967,1960,2025,190
+ALB,Albania,Europe & Central Asia,Upper middle income,6309,1960,2025,190
+AND,Andorra,Europe & Central Asia,High income,1685,1960,2025,49
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,6308,1960,2025,189
+ARG,Argentina,Latin America & Caribbean,Upper middle income,6681,1960,2025,190
+ARM,Armenia,Europe & Central Asia,Upper middle income,6230,1960,2025,190
+ASM,American Samoa,East Asia & Pacific,High income,2018,1960,2025,55
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,3715,1960,2025,98
+AUS,Australia,East Asia & Pacific,High income,6590,1960,2025,189
+AUT,Austria,Europe & Central Asia,High income,6722,1960,2025,189
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,6164,1960,2025,191
+BDI,Burundi,Sub-Saharan Africa,Low income,6147,1960,2025,184
+BEL,Belgium,Europe & Central Asia,High income,6489,1960,2025,188
+BEN,Benin,Sub-Saharan Africa,Lower middle income,6406,1960,2025,190
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,6289,1960,2025,186
+BGD,Bangladesh,South Asia,Lower middle income,6526,1960,2025,192
+BGR,Bulgaria,Europe & Central Asia,High income,6467,1960,2025,188
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,6334,1960,2025,183
+BHS,"Bahamas, The",Latin America & Caribbean,High income,4185,1960,2025,103
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,6012,1960,2025,190
+BLR,Belarus,Europe & Central Asia,Upper middle income,6364,1960,2025,192
+BLZ,Belize,Latin America & Caribbean,Upper middle income,6181,1960,2025,186
+BMU,Bermuda,North America,High income,3204,1960,2025,73
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,6433,1960,2025,185
+BRA,Brazil,Latin America & Caribbean,Upper middle income,6740,1960,2025,191
+BRB,Barbados,Latin America & Caribbean,High income,4237,1960,2025,112
+BRN,Brunei Darussalam,East Asia & Pacific,High income,4391,1960,2025,110
+BTN,Bhutan,South Asia,Lower middle income,4316,1960,2025,117
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,6105,1960,2025,179
+CAF,Central African Republic,Sub-Saharan Africa,Low income,6099,1960,2025,185
+CAN,Canada,North America,High income,6757,1960,2025,189
+CHE,Switzerland,Europe & Central Asia,High income,6609,1960,2025,189
+CHI,Channel Islands,Europe & Central Asia,High income,973,1960,2025,24
+CHL,Chile,Latin America & Caribbean,High income,6633,1960,2025,192
+CHN,China,East Asia & Pacific,Upper middle income,6735,1960,2025,193
+CIV,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,6400,1960,2025,191
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,6450,1960,2025,189
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,6005,1960,2025,186
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,6276,1960,2025,191
+COL,Colombia,Latin America & Caribbean,Upper middle income,6667,1960,2025,191
+COM,Comoros,Sub-Saharan Africa,Lower middle income,5871,1960,2025,183
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,4077,1960,2025,112
+CRI,Costa Rica,Latin America & Caribbean,High income,6657,1960,2025,193
+CUB,Cuba,Latin America & Caribbean,Upper middle income,4558,1960,2025,112
+CYM,Cayman Islands,Latin America & Caribbean,High income,2970,1960,2025,74
+CYP,Cyprus,Europe & Central Asia,High income,4671,1960,2025,120
+CZE,Czechia,Europe & Central Asia,High income,6351,1960,2025,190
+DEU,Germany,Europe & Central Asia,High income,6510,1960,2025,184
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5746,1960,2025,181
+DMA,Dominica,Latin America & Caribbean,Upper middle income,3911,1960,2025,97
+DNK,Denmark,Europe & Central Asia,High income,6690,1960,2025,188
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,6586,1960,2025,191
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,4796,1960,2025,123
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,6720,1960,2025,194
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6545,1960,2025,185
+ERI,Eritrea,Sub-Saharan Africa,Low income,3774,1960,2025,103
+ESP,Spain,Europe & Central Asia,High income,6576,1960,2025,185
+EST,Estonia,Europe & Central Asia,High income,6357,1960,2025,192
+ETH,Ethiopia,Sub-Saharan Africa,Low income,6343,1960,2025,193
+FIN,Finland,Europe & Central Asia,High income,6542,1960,2025,183
+FJI,Fiji,East Asia & Pacific,Upper middle income,4413,1960,2025,118
+FRA,France,Europe & Central Asia,High income,6535,1960,2025,182
+FRO,Faroe Islands,Europe & Central Asia,High income,2213,1960,2025,50
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,2718,1960,2025,83
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,6291,1960,2025,191
+GBR,United Kingdom,Europe & Central Asia,High income,6728,1960,2025,188
+GEO,Georgia,Europe & Central Asia,Upper middle income,6273,1960,2025,189
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,6439,1960,2025,191
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,6053,1960,2025,185
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,6225,1960,2025,189
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,6001,1960,2025,186
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,4139,1960,2025,114
+GRC,Greece,Europe & Central Asia,High income,6596,1960,2025,190
+GRD,Grenada,Latin America & Caribbean,Upper middle income,3700,1960,2025,101
+GRL,Greenland,Europe & Central Asia,High income,3009,1960,2025,70
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,6374,1960,2025,184
+GUM,Guam,East Asia & Pacific,High income,2363,1960,2025,62
+GUY,Guyana,Latin America & Caribbean,High income,6177,1960,2025,188
+HND,Honduras,Latin America & Caribbean,Lower middle income,6591,1960,2025,191
+HRV,Croatia,Europe & Central Asia,High income,6271,1960,2025,192
+HTI,Haiti,Latin America & Caribbean,Lower middle income,6097,1960,2025,185
+HUN,Hungary,Europe & Central Asia,High income,6535,1960,2025,187
+IDN,Indonesia,East Asia & Pacific,Upper middle income,6752,1960,2025,192
+IMN,Isle of Man,Europe & Central Asia,High income,1059,1960,2025,26
+IND,India,South Asia,Lower middle income,6697,1960,2025,194
+IRL,Ireland,Europe & Central Asia,High income,6676,1960,2025,190
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,6568,1960,2025,185
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,6259,1960,2025,186
+ISL,Iceland,Europe & Central Asia,High income,6350,1960,2025,187
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,6699,1960,2025,190
+ITA,Italy,Europe & Central Asia,High income,6816,1960,2025,193
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,6327,1960,2025,190
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,6566,1960,2025,193
+JPN,Japan,East Asia & Pacific,High income,6379,1960,2025,180
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,6275,1960,2025,190
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,6494,1960,2025,191
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,6153,1960,2025,187
+KHM,Cambodia,East Asia & Pacific,Lower middle income,6091,1960,2025,185
+KIR,Kiribati,East Asia & Pacific,Lower middle income,3695,1960,2025,98
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,3683,1960,2025,92
+KOR,"Korea, Rep.",East Asia & Pacific,High income,6539,1960,2025,187
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,6488,1960,2025,184
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,6081,1960,2025,186
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6141,1960,2025,189
+LBR,Liberia,Sub-Saharan Africa,Low income,5862,1960,2025,186
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,4260,1960,2025,105
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,5901,1960,2025,182
+LIE,Liechtenstein,Europe & Central Asia,High income,1626,1960,2025,46
+LKA,Sri Lanka,South Asia,Upper middle income,6555,1960,2025,191
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,6155,1960,2025,186
+LTU,Lithuania,Europe & Central Asia,High income,6354,1960,2025,192
+LUX,Luxembourg,Europe & Central Asia,High income,6435,1960,2025,187
+LVA,Latvia,Europe & Central Asia,High income,6359,1960,2025,192
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6657,1960,2025,193
+MDA,Moldova,Europe & Central Asia,Upper middle income,6146,1960,2025,187
+MDG,Madagascar,Sub-Saharan Africa,Low income,6339,1960,2025,190
+MDV,Maldives,South Asia,Upper middle income,5763,1960,2025,175
+MEX,Mexico,Latin America & Caribbean,Upper middle income,6712,1960,2025,191
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,2394,1960,2025,75
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,6119,1960,2025,186
+MLI,Mali,Sub-Saharan Africa,Low income,6265,1960,2025,186
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,6338,1960,2025,187
+MMR,Myanmar,East Asia & Pacific,Lower middle income,4649,1960,2025,122
+MNE,Montenegro,Europe & Central Asia,Upper middle income,3113,1960,2025,152
+MNG,Mongolia,East Asia & Pacific,Upper middle income,6257,1960,2025,189
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,1774,1960,2025,42
+MOZ,Mozambique,Sub-Saharan Africa,Low income,6185,1960,2025,189
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,6248,1960,2025,185
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,6352,1960,2025,186
+MWI,Malawi,Sub-Saharan Africa,Low income,6208,1960,2025,188
+MYS,Malaysia,East Asia & Pacific,Upper middle income,6648,1960,2025,191
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,5983,1960,2025,184
+NCL,New Caledonia,East Asia & Pacific,High income,3331,1960,2025,82
+NER,Niger,Sub-Saharan Africa,Low income,6336,1960,2025,185
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,6471,1960,2025,192
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,6344,1960,2025,190
+NLD,Netherlands,Europe & Central Asia,High income,6683,1960,2025,189
+NOR,Norway,Europe & Central Asia,High income,6519,1960,2025,182
+NPL,Nepal,South Asia,Lower middle income,6432,1960,2025,190
+NRU,Naoero,East Asia & Pacific,High income,2436,1960,2025,74
+NZL,New Zealand,East Asia & Pacific,High income,6529,1960,2025,183
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,6275,1960,2025,177
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6582,1960,2025,189
+PAN,Panama,Latin America & Caribbean,High income,6544,1960,2025,190
+PER,Peru,Latin America & Caribbean,Upper middle income,6779,1960,2025,195
+PHL,Philippines,East Asia & Pacific,Upper middle income,6590,1960,2025,190
+PLW,Palau,East Asia & Pacific,High income,3498,1960,2025,95
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,6191,1960,2025,187
+POL,Poland,Europe & Central Asia,High income,6459,1960,2025,187
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,3736,1960,2025,94
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,3889,1960,2025,101
+PRT,Portugal,Europe & Central Asia,High income,6594,1960,2025,191
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,6716,1960,2025,194
+PYF,French Polynesia,East Asia & Pacific,High income,3393,1960,2025,81
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,6361,1960,2025,185
+ROU,Romania,Europe & Central Asia,High income,6409,1960,2025,188
+RUS,Russian Federation,Europe & Central Asia,High income,6287,1960,2025,189
+RWA,Rwanda,Sub-Saharan Africa,Low income,6273,1960,2025,188
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,6350,1960,2025,182
+SDN,Sudan,Sub-Saharan Africa,Low income,4762,1960,2025,188
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,6433,1960,2025,190
+SGP,Singapore,East Asia & Pacific,High income,6414,1960,2025,184
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,5717,1960,2025,176
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,5915,1960,2025,180
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,6619,1960,2025,192
+SMR,San Marino,Europe & Central Asia,High income,1610,1960,2025,50
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,4099,1960,2025,107
+SRB,Serbia,Europe & Central Asia,Upper middle income,3283,1960,2025,150
+SSD,South Sudan,Sub-Saharan Africa,Low income,1583,1960,2025,79
+STP,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,5718,1960,2025,184
+SUR,Suriname,Latin America & Caribbean,Upper middle income,6211,1960,2025,187
+SVK,Slovak Republic,Europe & Central Asia,High income,6217,1960,2025,185
+SVN,Slovenia,Europe & Central Asia,High income,6284,1960,2025,192
+SWE,Sweden,Europe & Central Asia,High income,6703,1960,2025,188
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,6237,1960,2025,188
+SYC,Seychelles,Sub-Saharan Africa,High income,3980,1960,2025,105
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,4515,1960,2025,116
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,2824,1960,2025,71
+TCD,Chad,Sub-Saharan Africa,Low income,6243,1960,2025,186
+TGO,Togo,Sub-Saharan Africa,Lower middle income,6421,1960,2025,191
+THA,Thailand,East Asia & Pacific,Upper middle income,6520,1960,2025,184
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,6058,1960,2025,189
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,4105,1960,2025,117
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,3876,1960,2025,114
+TON,Tonga,East Asia & Pacific,Upper middle income,4023,1960,2025,111
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,6364,1960,2025,192
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,6488,1960,2025,187
+TUR,Turkiye,Europe & Central Asia,Upper middle income,6615,1960,2025,189
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,2669,1960,2025,82
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,6244,1960,2025,188
+UGA,Uganda,Sub-Saharan Africa,Low income,6130,1960,2025,184
+UKR,Ukraine,Europe & Central Asia,Upper middle income,6250,1960,2025,189
+URY,Uruguay,Latin America & Caribbean,High income,6755,1960,2025,191
+USA,United States,North America,High income,6914,1960,2025,192
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,4376,1960,2025,121
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,4183,1960,2025,107
+VEN,"Venezuela, RB",Latin America & Caribbean,Lower middle income,4756,1960,2025,121
+VGB,British Virgin Islands,Latin America & Caribbean,High income,2799,1960,2025,61
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,High income,2431,1960,2025,67
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,6369,1960,2025,190
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,4038,1960,2025,113
+WSM,Samoa,East Asia & Pacific,Upper middle income,4068,1960,2025,112
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,4126,1960,2025,116
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,6535,1960,2025,194
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,6309,1960,2025,188
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,6204,1960,2025,184
+CUW,Curacao,Latin America & Caribbean,High income,1083,1960,2025,35
+GIB,Gibraltar,Europe & Central Asia,High income,2305,1960,2025,52
+MAF,St. Martin (French part),Latin America & Caribbean,High income,747,1960,2025,24
+MCO,Monaco,Europe & Central Asia,High income,1604,1960,2025,47
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,826,1960,2025,31
+XKX,Kosovo,Europe & Central Asia,Upper middle income,900,1960,2025,34

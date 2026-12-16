@@ -1,0 +1,145 @@
+indicator_code,indicator_name,n_observed,first_year,last_year,n_countries,possible_cells,missing_rate,median_years_per_country,prt_n_observed,prt_last_year
+SM.POP.NETM,Net migration,14124,1960,2025,214,14124,0.0,66.0,66,2025.0
+SP.POP.65UP.TO.ZS,Population ages 65 and above (% of total population),14124,1960,2025,214,14124,0.0,66.0,66,2025.0
+SP.POP.TOTL,"Population, total",14124,1960,2025,214,14124,0.0,66.0,66,2025.0
+NY.GDP.MKTP.CD,GDP (current US$),11622,1960,2025,211,14124,0.17714528462192014,66.0,66,2025.0
+NY.GDP.PCAP.CD,GDP per capita (current US$),11622,1960,2025,211,14124,0.17714528462192014,66.0,66,2025.0
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual % growth)",9026,1960,2025,190,14124,0.36094590767487966,54.0,66,2025.0
+SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",13906,1960,2024,214,14124,0.015434721042197674,65.0,65,2024.0
+SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",13908,1960,2024,214,14124,0.015293118096856406,65.0,65,2024.0
+SP.POP.GROW,Population growth (annual %),13908,1961,2025,214,14124,0.015293118096856406,65.0,65,2025.0
+NY.GDP.MKTP.KD.ZG,GDP (annual % growth),11270,1961,2025,211,14124,0.20206740300198245,64.0,65,2025.0
+EN.CLC.CDDY.XD,Cooling Degree Days,13531,1960,2024,210,14124,0.04198527329368451,65.0,65,2024.0
+SH.DYN.MORT,"Mortality rate, under-5 (per 1,000 live births)",11811,1960,2024,195,14124,0.1637638062871708,65.0,65,2024.0
+EN.CLC.HDDY.XD,Heating Degree Days,10160,1960,2024,171,14124,0.2806570376663835,65.0,65,2024.0
+EN.CLC.SPEI.XD,Standardised Precipitation-Evapotranspiration Index,13248,1960,2023,207,14124,0.062022090059473234,64.0,64,2023.0
+AG.SRF.TOTL.K2,Surface area (sq. km),13245,1961,2023,213,14124,0.06223449447748508,63.0,63,2023.0
+EN.POP.DNST,Population density (people per sq. km of land area),12160,1961,2023,213,14124,0.13905409232512034,63.0,63,2023.0
+AG.LND.AGRI.ZS,Agricultural land (% of land area),11995,1961,2023,208,14124,0.15073633531577457,63.0,63,2023.0
+AG.PRD.FOOD.XD,Food production index (2014-2016 = 100),10857,1961,2022,192,14124,0.23130841121495327,62.0,62,2022.0
+EN.GHG.ALL.MT.CE.AR5,Total greenhouse gas emissions excluding LULUCF (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.ALL.PC.CE.AR5,Total greenhouse gas emissions per capita excluding LULUCF (t CO2e/capita),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.CH4.MT.CE.AR5,Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.CH4.WA.MT.CE.AR5,Methane (CH4) emissions from Waste (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.CO2.IP.MT.CE.AR5,Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.CO2.MT.CE.AR5,Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.CO2.PC.CE.AR5,Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.N2O.IP.MT.CE.AR5,Nitrous oxide (N2O) emissions from Industrial Processes (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.N2O.MT.CE.AR5,Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.N2O.WA.MT.CE.AR5,Nitrous oxide (N2O) emissions from Waste (Mt CO2e),11055,1970,2024,201,14124,0.21728971962616828,55.0,55,2024.0
+EN.GHG.CH4.AG.MT.CE.AR5,Methane (CH4) emissions from Agriculture (Mt CO2e),10942,1970,2024,199,14124,0.22529028603794954,55.0,55,2024.0
+EN.GHG.N2O.AG.MT.CE.AR5,Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e),10942,1970,2024,199,14124,0.22529028603794954,55.0,55,2024.0
+EN.GHG.CO2.RT.GDP.KD,Carbon intensity of GDP (kg CO2e per constant 2021 US$ of GDP),9761,1970,2024,198,14124,0.30890682526196545,55.0,55,2024.0
+EN.GHG.CH4.BU.MT.CE.AR5,Methane (CH4) emissions from Building (Energy) (Mt CO2e),10725,1970,2024,195,14124,0.24065420560747663,55.0,55,2024.0
+EN.GHG.N2O.BU.MT.CE.AR5,Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e),10725,1970,2024,195,14124,0.24065420560747663,55.0,55,2024.0
+EN.GHG.CH4.PI.MT.CE.AR5,Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e),10560,1970,2024,192,14124,0.25233644859813087,55.0,55,2024.0
+EN.GHG.CH4.TR.MT.CE.AR5,Methane (CH4) emissions from Transport (Energy) (Mt CO2e),10560,1970,2024,192,14124,0.25233644859813087,55.0,55,2024.0
+EN.GHG.CO2.PI.MT.CE.AR5,Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e),10560,1970,2024,192,14124,0.25233644859813087,55.0,55,2024.0
+EN.GHG.CO2.TR.MT.CE.AR5,Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e),10560,1970,2024,192,14124,0.25233644859813087,55.0,55,2024.0
+EN.GHG.N2O.TR.MT.CE.AR5,Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e),10560,1970,2024,192,14124,0.25233644859813087,55.0,55,2024.0
+EN.GHG.N2O.PI.MT.CE.AR5,Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e),10560,1970,2024,192,14124,0.25233644859813087,55.0,55,2024.0
+EN.GHG.CH4.IC.MT.CE.AR5,Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e),10505,1970,2024,191,14124,0.2562305295950156,55.0,55,2024.0
+EN.GHG.CO2.BU.MT.CE.AR5,Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e),10505,1970,2024,191,14124,0.2562305295950156,55.0,55,2024.0
+EN.GHG.CO2.IC.MT.CE.AR5,Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e),10505,1970,2024,191,14124,0.2562305295950156,55.0,55,2024.0
+EN.GHG.N2O.IC.MT.CE.AR5,Nitrous oxide (N2O) emissions from Industrial Combustion (Energy) (Mt CO2e),10505,1970,2024,191,14124,0.2562305295950156,55.0,55,2024.0
+EN.GHG.CH4.FE.MT.CE.AR5,Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e),10450,1970,2024,190,14124,0.2601246105919003,55.0,55,2024.0
+EN.GHG.CO2.FE.MT.CE.AR5,Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e),10340,1970,2024,188,14124,0.2679127725856698,55.0,55,2024.0
+EN.GHG.N2O.FE.MT.CE.AR5,Nitrous oxide (N2O) emissions from Fugitive Emissions (Energy) (Mt CO2e),10175,1970,2024,185,14124,0.27959501557632394,55.0,55,2024.0
+NY.ADJ.DFOR.GN.ZS,"Adjusted savings, net forest depletion (% of GNI)",7783,1970,2021,185,14124,0.44895213820447466,51.0,52,2021.0
+NY.ADJ.DRES.GN.ZS,"Adjusted savings, natural resources depletion (% of GNI)",7415,1970,2021,184,14124,0.4750070801472671,42.0,52,2021.0
+IP.PAT.RESD,"Patent applications, residents",3803,1980,2021,156,14124,0.7307419994335882,27.0,42,2021.0
+SE.ENR.PRSC.FM.ZS,"School enrollment, primary and secondary (gross), gender parity index (GPI)",5769,1970,2022,201,14124,0.5915463041631266,28.0,41,2020.0
+SE.XPD.TOTL.GB.ZS,"Government expenditure on education, total (% of government expenditure)",4502,1980,2025,199,14124,0.6812517700368168,23.0,39,2022.0
+SH.MED.BEDS.ZS,"Hospital beds (per 1,000 people)",4685,1960,2023,198,14124,0.6682951005380913,24.5,38,2022.0
+SL.TLF.ACTI.ZS,"Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)",6613,1990,2025,184,14124,0.5317898612291136,36.0,36,2025.0
+SL.TLF.CACT.FM.ZS,Ratio of female to male labor force participation rate (%) (modeled ILO estimate),6613,1990,2025,184,14124,0.5317898612291136,36.0,36,2025.0
+EG.ELC.ACCS.ZS,Access to electricity (% of population),6649,1990,2024,213,14124,0.5292410082129708,33.0,35,2024.0
+EG.ELC.ACCS.RU.ZS,"Access to electricity, rural (% of rural population)",6269,1990,2024,211,14124,0.5561455678278109,32.0,35,2024.0
+IT.NET.USER.ZS,Individuals using the Internet (% of population),6133,1990,2025,210,14124,0.5657745681110167,31.0,35,2024.0
+EN.GHG.CO2.RT.GDP.PP.KD,Carbon intensity of GDP (kg CO2e per 2021 PPP $),6513,1990,2024,189,14124,0.5388700084961767,35.0,35,2024.0
+SL.EMP.WORK.FE.ZS,"Wage and salaried workers, female (% of female employment) (modeled ILO estimate)",6429,1991,2025,184,14124,0.5448173322005098,35.0,35,2025.0
+SL.EMP.WORK.ZS,"Wage and salaried workers, total (% of total employment) (modeled ILO estimate)",6429,1991,2025,184,14124,0.5448173322005098,35.0,35,2025.0
+SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",6429,1991,2025,184,14124,0.5448173322005098,35.0,35,2025.0
+EG.USE.COMM.FO.ZS,Fossil fuel energy consumption (% of total),4945,1990,2024,178,14124,0.649886717643727,34.0,35,2024.0
+EG.USE.PCAP.KG.OE,Energy use (kg of oil equivalent per capita),5162,1990,2024,178,14124,0.6345227980741999,34.0,35,2024.0
+EN.GHG.FGAS.IP.MT.CE.AR5,Fluorinated greenhouse gases (F-gases) emissions from Industrial Processes (Mt CO2e),5355,1990,2024,153,14124,0.6208581138487681,35.0,35,2024.0
+AG.LND.FRST.ZS,Forest area (% of land area),7027,1990,2023,213,14124,0.5024780515434721,34.0,34,2023.0
+EN.GHG.CH4.ZG.AR5,Methane (CH4) emissions (total) excluding LULUCF (% change from 1990),6834,1991,2024,201,14124,0.516142735768904,34.0,34,2024.0
+EN.GHG.N2O.ZG.AR5,Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990),6834,1991,2024,201,14124,0.516142735768904,34.0,34,2024.0
+EN.GHG.TOT.ZG.AR5,Total greenhouse gas emissions excluding LULUCF (% change from 1990),6834,1991,2024,201,14124,0.516142735768904,34.0,34,2024.0
+EN.ATM.PM25.MC.M3,"PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",6766,1990,2023,199,14124,0.520957235910507,34.0,34,2023.0
+EN.GHG.CO2.ZG.AR5,Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990),6766,1991,2024,199,14124,0.520957235910507,34.0,34,2024.0
+SH.STA.OWAD.ZS,Prevalence of overweight (% of adults),6435,1990,2022,195,14124,0.544392523364486,33.0,33,2022.0
+EG.FEC.RNEW.ZS,Renewable energy consumption (% of total final energy consumption),6648,1990,2022,209,14124,0.5293118096856415,32.0,32,2021.0
+EG.ELC.COAL.ZS,Electricity production from coal sources (% of total),6081,1990,2024,207,14124,0.5694562446898895,32.0,32,2021.0
+EG.ELC.RNEW.ZS,Renewable electricity output (% of total electricity output),5743,1990,2021,207,14124,0.593387142452563,32.0,32,2021.0
+ER.H2O.FWST.ZS,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,6178,1962,2022,177,14124,0.5625885018408383,36.0,32,2022.0
+ER.H2O.FWTL.ZS,"Annual freshwater withdrawals, total (% of internal resources)",6148,1962,2022,176,14124,0.5647125460209572,36.0,32,2022.0
+NV.AGR.TOTL.ZS,"Agriculture, forestry, and fishing, value added (% of GDP)",9032,1960,2025,204,14124,0.36052109883885586,45.0,31,2025.0
+SG.GEN.PARL.ZS,Proportion of seats held by women in national parliaments (%),5259,1997,2025,193,14124,0.6276550552251488,28.0,29,2025.0
+IP.JRN.ARTC.SC,Scientific and technical journal articles,5488,1996,2023,196,14124,0.611441517983574,28.0,28,2023.0
+GB.XPD.RSDV.GD.ZS,Research and development expenditure (% of GDP),2411,1996,2024,153,14124,0.8292976493911073,16.0,28,2023.0
+GOV_WGI_CC_EST,Control of Corruption - Governance estimate (approx. -2.5 to +2.5),5097,1996,2024,203,14124,0.6391248937977909,26.0,26,2024.0
+GOV_WGI_PV_EST,Political Stability - Governance estimate (approx. -2.5 to +2.5),5151,1996,2024,203,14124,0.6353016142735769,26.0,26,2024.0
+GOV_WGI_RL_EST,Rule of Law - Governance estimate (approx. -2.5 to +2.5),5192,1996,2024,203,14124,0.632398753894081,26.0,26,2024.0
+GOV_WGI_VA_EST,Voice and Accountability - Governance estimate (approx. -2.5 to +2.5),5181,1996,2024,203,14124,0.6331775700934579,26.0,26,2024.0
+GOV_WGI_GE_EST,Government Effectiveness - Governance estimate (approx. -2.5 to +2.5),5064,1996,2024,201,14124,0.6414613423959219,26.0,26,2024.0
+GOV_WGI_RQ_EST,Regulatory Quality - Governance estimate (approx. -2.5 to +2.5),5065,1996,2024,201,14124,0.6413905409232512,26.0,26,2024.0
+NW.DOW.PC,Domestic comprehensive wealth per capita index (real chained 2019 US$),3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.DOW.TO,Domestic comprehensive wealth index (real chained 2019 US$),3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.HCA.FEMA.PC,"Human capital per capita, female (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.HCA.FEMA.TO,"Human capital, female (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.HCA.MALE.PC,"Human capital per capita, male (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.HCA.MALE.TO,"Human capital, male (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.HCA.PC,Human capital per capita (real chained 2019 US$),3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.HCA.TO,Human capital (real chained 2019 US$),3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.AGRI.PC,"Renewable natural capital per capita, agricultural land (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.AGRI.TO,"Renewable natural capital, agricultural land (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FISH.PC,"Renewable natural capital per capita, fisheries (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FISH.TO,"Renewable natural capital, fisheries (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FSTC.PC,"Renewable natural capital per capita, forest recreation, hunting and fishing services (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FSTC.TO,"Renewable natural capital, forest recreation, hunting and fishing services (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FSTP.PC,"Renewable natural capital per capita, nonwood forest protection ecosystem services (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FSTP.TO,"Renewable natural capital, nonwood forest protection ecosystem services (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FSTW.PC,"Renewable natural capital per capita, forest water ecosystem services (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FSTW.TO,"Renewable natural capital, forest water ecosystem services (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FTIM.PC,"Renewable natural capital per capita, timber (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.FTIM.TO,"Renewable natural capital, timber (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.HYDR.PC,"Renewable natural capital per capita, hydropower energy (real chained 2019 US$)",3859,1995,2020,151,14124,0.7267771169640329,26.0,26,2020.0
+NW.NCA.HYDR.TO,"Renewable natural capital, hydropower energy (real chained 2019 US$)",3859,1995,2020,151,14124,0.7267771169640329,26.0,26,2020.0
+NW.NCA.MANG.PC,"Renewable natural capital per capita, mangroves (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.MANG.TO,"Renewable natural capital, mangroves (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.MINR.PC,"Nonrenewable natural capital per capita, metals and minerals, sub-index, total (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.MINR.TO,"Nonrenewable natural capital, metals and minerals, sub-index, total (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.SSOI.PC,"Nonrenewable natural capital per capita, total (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.SSOI.TO,"Nonrenewable natural capital, total (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.TOTL.PC,"Renewable natural capital per capita, total (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NCA.TOTL.TO,"Renewable natural capital, total (real chained 2019 US$)",3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.NFA.PC,Foreign assets per capita (real chained 2019 US$),3821,1995,2020,151,14124,0.7294675729255169,26.0,26,2020.0
+NW.NFA.TO,Foreign assets (real chained 2019 US$),3821,1995,2020,151,14124,0.7294675729255169,26.0,26,2020.0
+NW.NFL.PC,Foreign liabilities per capita (real chained 2019 US$),3821,1995,2020,151,14124,0.7294675729255169,26.0,26,2020.0
+NW.NFL.TO,Foreign liabilities (real chained 2019 US$),3821,1995,2020,151,14124,0.7294675729255169,26.0,26,2020.0
+NW.PCA.PC,Produced capital per capita (real chained 2019 US$),3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.PCA.TO,Produced capital (real chained 2019 US$),3885,1995,2020,151,14124,0.7249362786745964,26.0,26,2020.0
+NW.TOW.PC,National comprehensive wealth per capita index (real chained 2019 US$),3821,1995,2020,151,14124,0.7294675729255169,26.0,26,2020.0
+NW.TOW.TO,National comprehensive wealth index (real chained 2019 US$),3821,1995,2020,151,14124,0.7294675729255169,26.0,26,2020.0
+AG.LND.FRLS.HA,Tree Cover Loss,4900,2001,2025,196,14124,0.6530727839139054,25.0,25,2025.0
+EG.CFT.ACCS.ZS,Access to clean fuels and technologies for cooking  (% of population),4536,2000,2023,189,14124,0.6788445199660154,24.0,24,2023.0
+EN.GHG.CO2.LU.DF.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e),4360,2000,2023,183,14124,0.6913055791560465,24.0,24,2023.0
+EN.GHG.CO2.LU.FL.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e),4380,2000,2023,183,14124,0.6898895497026338,24.0,24,2023.0
+EN.GHG.CO2.LU.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires (Mt CO2e),4392,2000,2023,183,14124,0.6890399320305862,24.0,24,2023.0
+EN.GHG.CO2.LU.OL.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Other Land (Mt CO2e),4165,2000,2023,182,14124,0.7051118663268197,24.0,24,2023.0
+EN.GHG.ALL.LU.MT.CE.AR5,Total greenhouse gas emissions including LULUCF (Mt CO2e),4224,2000,2023,176,14124,0.7009345794392523,24.0,24,2023.0
+SE.PRM.ENRR,"School enrollment, primary (% gross)",7420,1970,2025,206,14124,0.4746530727839139,39.5,23,2023.0
+EG.EGY.PRIM.PP.KD,Energy intensity level of primary energy (MJ/$2021 PPP GDP),4418,2000,2022,198,14124,0.6871990937411498,23.0,23,2022.0
+EN.GHG.CO2.LU.OS.MT.CE.AR5,Carbon dioxide (CO2) net fluxes from LULUCF - Organic Soil (Mt CO2e),4013,2000,2023,184,14124,0.7158736901727556,21.0,23,2022.0
+SN.ITK.DEFC.ZS,Prevalence of undernourishment (% of population),3785,2001,2023,167,14124,0.7320164259416596,23.0,23,2023.0
+EN.LND.LTMP.DC,Land Surface Temperature,4628,2000,2021,211,14124,0.6723307844803172,22.0,22,2021.0
+SL.UEM.NEET.FE.ME.ZS,"Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)",3853,2005,2025,184,14124,0.7272019258000566,21.0,21,2025.0
+SL.UEM.NEET.ME.ZS,"Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate)",3853,2005,2025,184,14124,0.7272019258000566,21.0,21,2025.0
+SI.DST.FRST.20,Income share held by lowest 20%,2421,1963,2025,170,14124,0.828589634664401,9.0,21,2023.0
+SI.POV.DDAY,Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population),2421,1963,2025,170,14124,0.828589634664401,9.0,21,2023.0
+SI.POV.GINI,Gini index,2421,1963,2025,170,14124,0.828589634664401,9.0,21,2023.0
+SI.POV.UMIC,Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population),2421,1963,2025,170,14124,0.828589634664401,9.0,21,2023.0
+SI.SPR.PGAP,Prosperity gap (average shortfall from a prosperity standard of $28/day),2421,1963,2025,170,14124,0.828589634664401,9.0,21,2023.0
+SI.POV.NAHC,Poverty headcount ratio at national poverty lines (% of population),1168,1985,2025,159,14124,0.9173038799207024,4.0,19,2021.0
