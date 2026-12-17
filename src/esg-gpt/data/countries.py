@@ -1,4 +1,4 @@
-"""Deterministic country resolution (no LLM).
+"""Deterministic country resolution (no LLM). Turn what the user types into a valid country
 
 Resolution order for one piece of text:
   1. ISO3 code            ("PRT")
