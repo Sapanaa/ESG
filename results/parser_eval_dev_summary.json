@@ -1,0 +1,114 @@
+{
+  "file": "questions.csv",
+  "n_questions": 44,
+  "n_scored_for_intent": 43,
+  "intent_accuracy": 1.0,
+  "country_accuracy": 1.0,
+  "start_year_accuracy": 1.0,
+  "end_year_accuracy": 1.0,
+  "ranking_n_and_order_accuracy": 1.0,
+  "intent_errors": [],
+  "country_errors": [],
+  "year_errors": [],
+  "confusion": {
+    "average": {
+      "average": 2,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "change": {
+      "average": 0,
+      "change": 3,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "country_comparison": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 7,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "definition": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 3,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "latest_value": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 5,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "ranking": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 4,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "summary": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 3,
+      "trend": 0,
+      "value_lookup": 0
+    },
+    "trend": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 4,
+      "value_lookup": 0
+    },
+    "value_lookup": {
+      "average": 0,
+      "change": 0,
+      "country_comparison": 0,
+      "definition": 0,
+      "latest_value": 0,
+      "ranking": 0,
+      "summary": 0,
+      "trend": 0,
+      "value_lookup": 12
+    }
+  }
+}

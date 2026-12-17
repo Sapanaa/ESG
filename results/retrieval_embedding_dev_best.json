@@ -1,0 +1,30 @@
+{
+  "winner_on_dev": "emb(bge-small-en-v1.5,meta=False,qprefix=yes)",
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "metrics": {
+    "core_in_core_top1": 0.8741,
+    "core_in_core_top3": 0.951,
+    "core_in_core_mrr": 0.9135,
+    "core_in_full_mrr": 0.8693,
+    "ext_in_full_mrr": 0.7835,
+    "abstention_auroc": 0.9573
+  },
+  "abstention_at_dev_threshold": {
+    "threshold": 0.7166,
+    "answerable_answered": 0.8537,
+    "no_match_abstained": 1.0
+  },
+  "per_category_core_in_core_mrr": {
+    "ambiguous": 0.3417,
+    "jargon": 0.8701,
+    "keyword": 0.946,
+    "name": 0.9889,
+    "paraphrase": 0.8761
+  },
+  "n_dev": {
+    "core": 143,
+    "extended": 21,
+    "no_match": 12
+  }
+}

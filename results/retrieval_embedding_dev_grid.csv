@@ -1,0 +1,7 @@
+config,model,revision,include_meta,query_prefix,core_in_core_top1,core_in_core_top3,core_in_core_mrr,core_in_core_mrr_lenient,core_in_full_top1,core_in_full_mrr,ext_in_full_top1,ext_in_full_mrr,abstention_auroc
+"emb(all-MiniLM-L6-v2,meta=False,qprefix=no)",sentence-transformers/all-MiniLM-L6-v2,1110a243fdf4706b3f48f1d95db1a4f5529b4d41,False,False,0.8811,0.9441,0.9126,0.9208,0.8252,0.8633,0.7143,0.8048,0.9284
+"emb(all-MiniLM-L6-v2,meta=True,qprefix=no)",sentence-transformers/all-MiniLM-L6-v2,1110a243fdf4706b3f48f1d95db1a4f5529b4d41,True,False,0.8112,0.9231,0.8729,0.882,0.7762,0.8337,0.7143,0.7911,0.9126
+"emb(bge-small-en-v1.5,meta=False,qprefix=no)",BAAI/bge-small-en-v1.5,5c38ec7c405ec4b44b94cc5a9bb96e735b38267a,False,False,0.8671,0.9371,0.908,0.9196,0.8252,0.8628,0.6667,0.7802,0.9599
+"emb(bge-small-en-v1.5,meta=False,qprefix=yes)",BAAI/bge-small-en-v1.5,5c38ec7c405ec4b44b94cc5a9bb96e735b38267a,False,True,0.8741,0.951,0.9135,0.9263,0.8322,0.8693,0.6667,0.7835,0.9573
+"emb(bge-small-en-v1.5,meta=True,qprefix=no)",BAAI/bge-small-en-v1.5,5c38ec7c405ec4b44b94cc5a9bb96e735b38267a,True,False,0.8042,0.9161,0.8707,0.8783,0.7273,0.7943,0.5714,0.7431,0.9436
+"emb(bge-small-en-v1.5,meta=True,qprefix=yes)",BAAI/bge-small-en-v1.5,5c38ec7c405ec4b44b94cc5a9bb96e735b38267a,True,True,0.8252,0.9231,0.8826,0.8908,0.7413,0.8138,0.6667,0.7754,0.936

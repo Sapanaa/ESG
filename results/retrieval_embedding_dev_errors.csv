@@ -1,0 +1,16 @@
+query_id,query,category,gold,gold_rank,top_k
+R002,how much air conditioning demand a country has,paraphrase,EN.CLC.CDDY.XD,12,EG.IMP.CONS.ZS|EG.ELC.ACCS.ZS|EG.USE.PCAP.KG.OE
+R010,number of days with dangerously high heat,paraphrase,EN.CLC.HEAT.XD,3,EN.CLC.HDDY.XD|EN.CLC.CDDY.XD|EN.CLC.HEAT.XD
+R014,how dry or wet is the climate,paraphrase,EN.CLC.SPEI.XD,2,EN.LND.LTMP.DC|EN.CLC.SPEI.XD|EN.H2O.BDYS.ZS
+R030,total greenhouse gas emissions,name,EN.GHG.ALL.MT.CE.AR5,2,EN.GHG.ALL.PC.CE.AR5|EN.GHG.ALL.MT.CE.AR5|EN.GHG.CH4.MT.CE.AR5
+R040,carbon absorbed or released by land use and forests,paraphrase,EN.GHG.CO2.LU.MT.CE.AR5,5,AG.LND.FRST.ZS|EN.GHG.CO2.PC.CE.AR5|AG.LND.PFLS.HA
+R041,land use change carbon,keyword,EN.GHG.CO2.LU.MT.CE.AR5,9,EN.LND.LTMP.DC|AG.LND.FRST.ZS|AG.LND.AGRI.ZS
+R044,how much CO2 does the country emit,paraphrase,EN.GHG.CO2.MT.CE.AR5,3,EN.GHG.CO2.PC.CE.AR5|EN.GHG.ALL.PC.CE.AR5|EN.GHG.CO2.MT.CE.AR5
+R048,per capita carbon,keyword,EN.GHG.CO2.PC.CE.AR5,2,EN.GHG.ALL.PC.CE.AR5|EN.GHG.CO2.PC.CE.AR5|EG.USE.PCAP.KG.OE
+R051,laughing gas released by the country,paraphrase,EN.GHG.N2O.MT.CE.AR5,3,EN.GHG.CH4.MT.CE.AR5|EN.GHG.ALL.MT.CE.AR5|EN.GHG.N2O.MT.CE.AR5
+R062,clean energy,ambiguous,EG.FEC.RNEW.ZS,5,EG.USE.PCAP.KG.OE|EG.CFT.ACCS.ZS|EG.USE.COMM.FO.ZS
+R157,more people arriving than leaving,paraphrase,SM.POP.NETM,14,EG.ELC.ACCS.ZS|SP.POP.65UP.TO.ZS|IT.NET.USER.ZS
+R198,how many people are working or looking for work,paraphrase,SL.TLF.ACTI.ZS,5,SL.TLF.0714.ZS|IT.NET.USER.ZS|SH.STA.SMSS.ZS
+R199,labour participation,keyword,SL.TLF.ACTI.ZS,2,SL.TLF.CACT.FM.ZS|SL.TLF.ACTI.ZS|SL.EMP.WORK.ZS
+R201,NEET rate,jargon,SL.UEM.NEET.ME.ZS,11,SE.ADT.LITR.ZS|SE.XPD.TOTL.GB.ZS|NY.ADJ.DRES.GN.ZS
+R204,how many people are out of work,paraphrase,SL.UEM.TOTL.ZS,2,SL.TLF.0714.ZS|SL.UEM.TOTL.ZS|SH.STA.SMSS.ZS
