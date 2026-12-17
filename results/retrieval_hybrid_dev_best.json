@@ -1,0 +1,68 @@
+{
+  "winner_on_dev": "hybrid-score(0.15*bm25(k1=2.0,b=0.75,stem=True,meta=True,name_w=2)+0.85*emb(bge-small-en-v1.5,meta=False,qprefix=yes))",
+  "metrics": {
+    "core_in_core_top1": 0.8671,
+    "core_in_core_top3": 0.9301,
+    "core_in_core_mrr": 0.9081,
+    "core_in_full_mrr": 0.8605,
+    "ext_in_full_mrr": 0.7791,
+    "abstention_auroc": 0.9573
+  },
+  "single_retrievers_dev": {
+    "bge": {
+      "core_in_core_top1": 0.8741,
+      "core_in_core_top3": 0.951,
+      "core_in_core_mrr": 0.9135,
+      "core_in_full_mrr": 0.8693,
+      "ext_in_full_mrr": 0.7835,
+      "abstention_auroc": 0.9573
+    },
+    "mini": {
+      "core_in_core_top1": 0.8811,
+      "core_in_core_top3": 0.9441,
+      "core_in_core_mrr": 0.9126,
+      "core_in_full_mrr": 0.8633,
+      "ext_in_full_mrr": 0.8048,
+      "abstention_auroc": 0.9284
+    },
+    "bm25": {
+      "core_in_core_top1": 0.6643,
+      "core_in_core_top3": 0.7832,
+      "core_in_core_mrr": 0.728,
+      "core_in_full_mrr": 0.65,
+      "ext_in_full_mrr": 0.7595,
+      "abstention_auroc": 0.8229
+    },
+    "tfidf": {
+      "core_in_core_top1": 0.6434,
+      "core_in_core_top3": 0.8042,
+      "core_in_core_mrr": 0.7365,
+      "core_in_full_mrr": 0.6657,
+      "ext_in_full_mrr": 0.657,
+      "abstention_auroc": 0.8394
+    }
+  },
+  "paired_vs_dense_bge_top1": {
+    "fixed_by_hybrid": 2,
+    "broken_by_hybrid": 4,
+    "both_right": 124,
+    "both_wrong": 13
+  },
+  "abstention_at_dev_threshold": {
+    "threshold": 0.7166,
+    "answerable_answered": 0.8537,
+    "no_match_abstained": 1.0
+  },
+  "per_category_core_in_core_mrr": {
+    "ambiguous": 0.3208,
+    "jargon": 0.8681,
+    "keyword": 0.92,
+    "name": 1.0,
+    "paraphrase": 0.871
+  },
+  "n_dev": {
+    "core": 143,
+    "extended": 21,
+    "no_match": 12
+  }
+}

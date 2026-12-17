@@ -1,0 +1,18 @@
+query_id,query,category,gold,gold_rank,top_k
+R002,how much air conditioning demand a country has,paraphrase,EN.CLC.CDDY.XD,13,EG.IMP.CONS.ZS|EG.ELC.ACCS.ZS|EG.USE.PCAP.KG.OE
+R010,number of days with dangerously high heat,paraphrase,EN.CLC.HEAT.XD,3,EN.CLC.HDDY.XD|EN.CLC.CDDY.XD|EN.CLC.HEAT.XD
+R014,how dry or wet is the climate,paraphrase,EN.CLC.SPEI.XD,2,EN.LND.LTMP.DC|EN.CLC.SPEI.XD|EN.H2O.BDYS.ZS
+R040,carbon absorbed or released by land use and forests,paraphrase,EN.GHG.CO2.LU.MT.CE.AR5,5,AG.LND.FRST.ZS|EN.GHG.CO2.PC.CE.AR5|AG.LND.PFLS.HA
+R041,land use change carbon,keyword,EN.GHG.CO2.LU.MT.CE.AR5,5,EN.LND.LTMP.DC|AG.LND.AGRI.ZS|AG.LND.FRST.ZS
+R044,how much CO2 does the country emit,paraphrase,EN.GHG.CO2.MT.CE.AR5,2,EN.GHG.CO2.PC.CE.AR5|EN.GHG.CO2.MT.CE.AR5|EN.GHG.CO2.LU.MT.CE.AR5
+R051,laughing gas released by the country,paraphrase,EN.GHG.N2O.MT.CE.AR5,4,EN.GHG.ALL.MT.CE.AR5|EN.GHG.ALL.PC.CE.AR5|EN.GHG.CH4.MT.CE.AR5
+R062,clean energy,ambiguous,EG.FEC.RNEW.ZS,5,EG.CFT.ACCS.ZS|EG.USE.PCAP.KG.OE|EG.USE.COMM.FO.ZS
+R155,contract and property rights enforcement,keyword,GOV_WGI_RL_EST,2,SD.ESR.PERF.XQ|GOV_WGI_RL_EST|GOV_WGI_CC_EST
+R157,more people arriving than leaving,paraphrase,SM.POP.NETM,14,SH.MED.BEDS.ZS|EN.POP.DNST|SH.STA.SMSS.ZS
+R167,clean water supply,keyword,SH.H2O.SMDW.ZS,2,EN.H2O.BDYS.ZS|SH.H2O.SMDW.ZS|ER.H2O.FWST.ZS
+R193,share of employees,keyword,SL.EMP.WORK.ZS,2,SI.DST.FRST.20|SL.EMP.WORK.ZS|SL.UEM.NEET.ME.ZS
+R198,how many people are working or looking for work,paraphrase,SL.TLF.ACTI.ZS,9,SL.TLF.0714.ZS|SH.STA.SMSS.ZS|IT.NET.USER.ZS
+R199,labour participation,keyword,SL.TLF.ACTI.ZS,2,SL.TLF.CACT.FM.ZS|SL.TLF.ACTI.ZS|SL.EMP.WORK.ZS
+R201,NEET rate,jargon,SL.UEM.NEET.ME.ZS,13,SE.ADT.LITR.ZS|SL.TLF.CACT.FM.ZS|SL.TLF.ACTI.ZS
+R204,how many people are out of work,paraphrase,SL.UEM.TOTL.ZS,4,SH.STA.SMSS.ZS|SL.TLF.0714.ZS|SH.MED.BEDS.ZS
+R226,extreme poverty,ambiguous,SI.POV.DDAY,2,SI.POV.NAHC|SI.POV.UMIC|SI.POV.DDAY
