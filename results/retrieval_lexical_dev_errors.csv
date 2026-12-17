@@ -1,0 +1,51 @@
+query_id,query,category,gold,gold_rank,top_k
+R002,how much air conditioning demand a country has,paraphrase,EN.CLC.CDDY.XD,11,SH.DTH.COMM.ZS|SI.POV.DDAY|SI.POV.UMIC
+R006,shoreline defences,keyword,EN.CLC.CSTP.ZS,51,SI.SPR.PGAP|SI.POV.NAHC|SH.STA.OWAD.ZS
+R010,number of days with dangerously high heat,paraphrase,EN.CLC.HEAT.XD,2,EN.CLC.HDDY.XD|EN.CLC.HEAT.XD|EN.CLC.CDDY.XD
+R013,drought index,keyword,EN.CLC.SPEI.XD,4,SI.POV.GINI|EN.CLC.HEAT.XD|AG.PRD.FOOD.XD
+R014,how dry or wet is the climate,paraphrase,EN.CLC.SPEI.XD,49,IT.NET.USER.ZS|GOV_WGI_RL_EST|GOV_WGI_RQ_EST
+R019,how hot is the ground,paraphrase,EN.LND.LTMP.DC,20,IT.NET.USER.ZS|NY.GDP.MKTP.KD.ZG|SE.PRM.ENRR
+R025,is the country running out of water,paraphrase,ER.H2O.FWST.ZS,2,EN.H2O.BDYS.ZS|ER.H2O.FWST.ZS|IT.NET.USER.ZS
+R034,how many greenhouse gases does each person cause,paraphrase,EN.GHG.ALL.PC.CE.AR5,2,EN.GHG.ALL.MT.CE.AR5|EN.GHG.ALL.PC.CE.AR5|SH.DTH.COMM.ZS
+R040,carbon absorbed or released by land use and forests,paraphrase,EN.GHG.CO2.LU.MT.CE.AR5,8,AG.LND.FRST.ZS|AG.LND.AGRI.ZS|AG.LND.PFLS.HA
+R041,land use change carbon,keyword,EN.GHG.CO2.LU.MT.CE.AR5,4,EN.GHG.CO2.MT.CE.AR5|AG.LND.AGRI.ZS|EN.GHG.CO2.PC.CE.AR5
+R042,CO2 emissions,ambiguous,EN.GHG.CO2.MT.CE.AR5,2,EN.GHG.ALL.MT.CE.AR5|EN.GHG.CO2.MT.CE.AR5|EN.GHG.CH4.MT.CE.AR5
+R044,how much CO2 does the country emit,paraphrase,EN.GHG.CO2.MT.CE.AR5,6,IT.NET.USER.ZS|SI.POV.NAHC|SI.POV.DDAY
+R050,N2O emissions,jargon,EN.GHG.N2O.MT.CE.AR5,2,EN.GHG.ALL.MT.CE.AR5|EN.GHG.N2O.MT.CE.AR5|EN.GHG.CH4.MT.CE.AR5
+R051,laughing gas released by the country,paraphrase,EN.GHG.N2O.MT.CE.AR5,25,IT.NET.USER.ZS|EN.GHG.ALL.MT.CE.AR5|EN.GHG.ALL.PC.CE.AR5
+R057,coal power share,keyword,EG.ELC.COAL.ZS,2,SI.DST.FRST.20|EG.ELC.COAL.ZS|SL.UEM.NEET.ME.ZS
+R062,clean energy,ambiguous,EG.FEC.RNEW.ZS,3,EG.IMP.CONS.ZS|EG.EGY.PRIM.PP.KD|EG.FEC.RNEW.ZS
+R072,how much energy does each person use,paraphrase,EG.USE.PCAP.KG.OE,2,EG.IMP.CONS.ZS|EG.USE.PCAP.KG.OE|EG.EGY.PRIM.PP.KD
+R075,how much of the country is farmland,paraphrase,AG.LND.AGRI.ZS,2,IT.NET.USER.ZS|AG.LND.AGRI.ZS|AG.LND.FRST.ZS
+R076,farmland share,keyword,AG.LND.AGRI.ZS,2,SI.DST.FRST.20|AG.LND.AGRI.ZS|SL.UEM.NEET.ME.ZS
+R081,how important is farming to the economy,paraphrase,NV.AGR.TOTL.ZS,52,EG.IMP.CONS.ZS|SD.ESR.PERF.XQ|IT.NET.USER.ZS
+R082,agriculture share of GDP,keyword,NV.AGR.TOTL.ZS,2,AG.LND.AGRI.ZS|NV.AGR.TOTL.ZS|SI.DST.FRST.20
+R087,how forested is the country,paraphrase,AG.LND.FRST.ZS,3,AG.LND.PFLS.HA|NY.ADJ.DFOR.GN.ZS|AG.LND.FRST.ZS
+R090,destruction of old-growth rainforest,paraphrase,AG.LND.PFLS.HA,2,NY.GDP.MKTP.KD.ZG|AG.LND.PFLS.HA|AG.LND.FRST.ZS
+R094,endangered animals,keyword,EN.MAM.THRD.NO,4,IT.NET.USER.ZS|SE.ENR.PRSC.FM.ZS|SL.TLF.CACT.FM.ZS
+R113,how fast is the economy growing,paraphrase,NY.GDP.MKTP.KD.ZG,2,SD.ESR.PERF.XQ|NY.GDP.MKTP.KD.ZG|IT.NET.USER.ZS
+R115,are girls and boys equally enrolled in school,paraphrase,SE.ENR.PRSC.FM.ZS,2,SE.PRM.ENRR|SE.ENR.PRSC.FM.ZS|AG.LND.FRST.ZS
+R119,female representation in national politics,paraphrase,SG.GEN.PARL.ZS,2,SL.TLF.CACT.FM.ZS|SG.GEN.PARL.ZS|SI.POV.NAHC
+R122,gender gap in labour participation,keyword,SL.TLF.CACT.FM.ZS,2,SL.TLF.ACTI.ZS|SL.TLF.CACT.FM.ZS|SE.ENR.PRSC.FM.ZS
+R127,how well does the government work,paraphrase,GOV_WGI_GE_EST,2,SE.XPD.TOTL.GB.ZS|GOV_WGI_GE_EST|IT.NET.USER.ZS
+R130,how good are the government's business regulations,paraphrase,GOV_WGI_RQ_EST,3,GOV_WGI_GE_EST|SE.XPD.TOTL.GB.ZS|GOV_WGI_RQ_EST
+R134,democratic participation and freedom of expression,keyword,GOV_WGI_VA_EST,51,SL.TLF.ACTI.ZS|SL.TLF.CACT.FM.ZS|SP.POP.65UP.TO.ZS
+R155,contract and property rights enforcement,keyword,GOV_WGI_RL_EST,63,SD.ESR.PERF.XQ|SP.UWT.TFRT|GOV_WGI_CC_EST
+R157,more people arriving than leaving,paraphrase,SM.POP.NETM,75,SH.H2O.SMDW.ZS|SH.STA.SMSS.ZS|EN.POP.DNST
+R163,how many people have power at home,paraphrase,EG.ELC.ACCS.ZS,32,SH.MED.BEDS.ZS|SH.STA.SMSS.ZS|SH.H2O.SMDW.ZS
+R167,clean water supply,keyword,SH.H2O.SMDW.ZS,4,EN.H2O.BDYS.ZS|EG.CFT.ACCS.ZS|ER.H2O.FWST.ZS
+R173,how long do people live,paraphrase,SP.DYN.LE00.IN,12,SE.ADT.LITR.ZS|SH.MED.BEDS.ZS|EN.POP.DNST
+R176,how many children do women have on average,paraphrase,SP.DYN.TFRT.IN,5,SL.TLF.0714.ZS|SI.SPR.PGAP|SP.UWT.TFRT
+R179,share of elderly people,paraphrase,SP.POP.65UP.TO.ZS,34,SI.DST.FRST.20|EN.POP.DNST|SE.ADT.LITR.ZS
+R183,how many adults can read and write,paraphrase,SE.ADT.LITR.ZS,2,SH.STA.OWAD.ZS|SE.ADT.LITR.ZS|AG.LND.AGRI.ZS
+R189,how much of public spending goes to schools,paraphrase,SE.XPD.TOTL.GB.ZS,3,SE.PRM.ENRR|SE.ENR.PRSC.FM.ZS|SE.XPD.TOTL.GB.ZS
+R193,share of employees,keyword,SL.EMP.WORK.ZS,4,SL.UEM.NEET.ME.ZS|SI.DST.FRST.20|SL.TLF.0714.ZS
+R198,how many people are working or looking for work,paraphrase,SL.TLF.ACTI.ZS,22,SH.H2O.SMDW.ZS|EG.CFT.ACCS.ZS|SH.STA.SMSS.ZS
+R201,NEET rate,jargon,SL.UEM.NEET.ME.ZS,31,SL.TLF.CACT.FM.ZS|SP.DYN.TFRT.IN|SM.POP.NETM
+R204,how many people are out of work,paraphrase,SL.UEM.TOTL.ZS,40,EN.POP.DNST|SH.STA.SMSS.ZS|SH.H2O.SMDW.ZS
+R212,children dying per 1000 births,paraphrase,SH.DYN.MORT,3,SL.TLF.0714.ZS|SP.DYN.TFRT.IN|SH.DYN.MORT
+R217,obesity rate,keyword,SH.STA.OWAD.ZS,70,SL.TLF.CACT.FM.ZS|SP.DYN.TFRT.IN|EN.POP.DNST
+R220,hunger,keyword,SN.ITK.DEFC.ZS,75,AG.LND.FRLS.HA|EN.H2O.BDYS.ZS|ER.H2O.FWST.ZS
+R221,share of people who do not get enough food,paraphrase,SN.ITK.DEFC.ZS,13,SL.UEM.NEET.ME.ZS|SI.DST.FRST.20|EN.POP.DNST
+R226,extreme poverty,ambiguous,SI.POV.DDAY,2,SI.POV.NAHC|SI.POV.DDAY|SI.POV.UMIC
+R227,people living on less than three dollars a day,paraphrase,SI.POV.DDAY,9,SE.ADT.LITR.ZS|SH.H2O.SMDW.ZS|SH.STA.SMSS.ZS

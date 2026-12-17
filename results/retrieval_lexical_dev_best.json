@@ -1,0 +1,48 @@
+{
+  "bm25": {
+    "kind": "bm25",
+    "config": "bm25(k1=2.0,b=0.75,stem=True,meta=True,name_w=2)",
+    "core_in_core_top1": 0.6643,
+    "core_in_core_top3": 0.7832,
+    "core_in_core_mrr": 0.728,
+    "core_in_core_mrr_lenient": 0.7336,
+    "core_in_full_top1": 0.5664,
+    "core_in_full_mrr": 0.65,
+    "ext_in_full_top1": 0.7143,
+    "ext_in_full_mrr": 0.7595,
+    "abstention_auroc": 0.8229,
+    "params": "{\"k1\": 2.0, \"b\": 0.75, \"stem\": true, \"include_meta\": true, \"name_weight\": 2}"
+  },
+  "tfidf": {
+    "kind": "tfidf",
+    "config": "tfidf-char(ngram=3-5,meta=False)",
+    "core_in_core_top1": 0.6434,
+    "core_in_core_top3": 0.8042,
+    "core_in_core_mrr": 0.7365,
+    "core_in_core_mrr_lenient": 0.7424,
+    "core_in_full_top1": 0.5874,
+    "core_in_full_mrr": 0.6657,
+    "ext_in_full_top1": 0.5238,
+    "ext_in_full_mrr": 0.657,
+    "abstention_auroc": 0.8394,
+    "params": "{\"ngram\": [3, 5], \"include_meta\": false}"
+  },
+  "winner_on_dev": "tfidf",
+  "abstention_at_dev_threshold": {
+    "threshold": 0.4304,
+    "answerable_answered": 0.5976,
+    "no_match_abstained": 1.0
+  },
+  "per_category_core_in_core_mrr": {
+    "ambiguous": 0.375,
+    "jargon": 0.7903,
+    "keyword": 0.6952,
+    "name": 1.0,
+    "paraphrase": 0.5569
+  },
+  "n_dev": {
+    "core": 143,
+    "extended": 21,
+    "no_match": 12
+  }
+}
