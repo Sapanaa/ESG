@@ -1,0 +1,267 @@
+question_id,question_type,check,passed,detail,known_gap
+Q001,value_lookup,PRT.value,True,31.3,False
+Q001,value_lookup,chart_type,True,"got none, expected none",False
+Q002,value_lookup,ESP.value,True,82.8317,False
+Q002,value_lookup,chart_type,True,"got none, expected none",False
+Q003,value_lookup,DEU.value,True,1.8019,False
+Q003,value_lookup,chart_type,True,"got none, expected none",False
+Q004,value_lookup,BRA.value,True,34.4,False
+Q004,value_lookup,chart_type,True,"got none, expected none",False
+Q005,value_lookup,FRA.value,True,77.28,False
+Q005,value_lookup,chart_type,True,"got none, expected none",False
+Q006,latest_value,PRT.latest_year,True,2024,False
+Q006,latest_value,PRT.latest_value,True,,False
+Q006,latest_value,chart_type,True,"got none, expected none",False
+Q007,latest_value,PRT.latest_year,True,2024,False
+Q007,latest_value,PRT.latest_value,True,,False
+Q007,latest_value,chart_type,True,"got none, expected none",False
+Q008,latest_value,DEU.latest_year,True,2024,False
+Q008,latest_value,DEU.latest_value,True,,False
+Q008,latest_value,chart_type,True,"got none, expected none",False
+Q009,trend,PRT.start_year,True,2000,False
+Q009,trend,PRT.start_value,True,,False
+Q009,trend,PRT.end_year,True,2024,False
+Q009,trend,PRT.end_value,True,,False
+Q009,trend,PRT.n_obs,True,25,False
+Q009,trend,chart_type,True,"got line, expected line",False
+Q010,trend,PRT.start_year,True,1990,False
+Q010,trend,PRT.start_value,True,,False
+Q010,trend,PRT.end_year,True,2021,False
+Q010,trend,PRT.end_value,True,,False
+Q010,trend,PRT.n_obs,True,32,False
+Q010,trend,chart_type,True,"got line, expected line",False
+Q011,trend,ESP.start_year,True,2000,False
+Q011,trend,ESP.start_value,True,,False
+Q011,trend,ESP.end_year,True,2020,False
+Q011,trend,ESP.end_value,True,,False
+Q011,trend,ESP.n_obs,True,21,False
+Q011,trend,ESP.missing_years,True,0 missing,False
+Q011,trend,chart_type,True,"got line, expected line",False
+Q012,trend,DEU.start_year,True,1968,False
+Q012,trend,DEU.start_value,True,,False
+Q012,trend,DEU.end_year,True,2024,False
+Q012,trend,DEU.end_value,True,,False
+Q012,trend,DEU.n_obs,True,57,False
+Q012,trend,chart_type,True,"got line, expected line",False
+Q013,change,PRT.start,True,,False
+Q013,change,PRT.end,True,,False
+Q013,change,PRT.abs_change,True,,False
+Q013,change,PRT.pct_change,True,,False
+Q013,change,PRT.pp_vs_pct_unit,True,is_percent=True,False
+Q013,change,chart_type,True,"got bar, expected bar",False
+Q014,change,PRT.start,True,,False
+Q014,change,PRT.end,True,,False
+Q014,change,PRT.abs_change,True,,False
+Q014,change,PRT.pct_change,True,,False
+Q014,change,PRT.pp_vs_pct_unit,True,is_percent=False,False
+Q014,change,chart_type,True,"got bar, expected bar",False
+Q015,change,BRA.start,True,,False
+Q015,change,BRA.end,True,,False
+Q015,change,BRA.abs_change,True,,False
+Q015,change,BRA.pct_change,True,,False
+Q015,change,BRA.pp_vs_pct_unit,True,is_percent=True,False
+Q015,change,chart_type,True,"got bar, expected bar",False
+Q016,country_comparison,PRT.start_year,True,2010,False
+Q016,country_comparison,PRT.start_value,True,,False
+Q016,country_comparison,PRT.end_year,True,2023,False
+Q016,country_comparison,PRT.end_value,True,,False
+Q016,country_comparison,PRT.n_obs,True,14,False
+Q016,country_comparison,PRT.missing_years,True,0 missing,False
+Q016,country_comparison,ESP.start_year,True,2010,False
+Q016,country_comparison,ESP.start_value,True,,False
+Q016,country_comparison,ESP.end_year,True,2023,False
+Q016,country_comparison,ESP.end_value,True,,False
+Q016,country_comparison,ESP.n_obs,True,14,False
+Q016,country_comparison,ESP.missing_years,True,0 missing,False
+Q016,country_comparison,chart_type,True,"got multi_line, expected multi_line",False
+Q017,country_comparison,PRT.start_year,True,2010,False
+Q017,country_comparison,PRT.start_value,True,,False
+Q017,country_comparison,PRT.end_year,True,2021,False
+Q017,country_comparison,PRT.end_value,True,,False
+Q017,country_comparison,PRT.n_obs,True,12,False
+Q017,country_comparison,PRT.missing_years,True,2 missing,False
+Q017,country_comparison,ESP.start_year,True,2010,False
+Q017,country_comparison,ESP.start_value,True,,False
+Q017,country_comparison,ESP.end_year,True,2021,False
+Q017,country_comparison,ESP.end_value,True,,False
+Q017,country_comparison,ESP.n_obs,True,12,False
+Q017,country_comparison,ESP.missing_years,True,2 missing,False
+Q017,country_comparison,chart_type,True,"got multi_line, expected multi_line",False
+Q018,country_comparison,PRT.start_year,True,2000,False
+Q018,country_comparison,PRT.start_value,True,,False
+Q018,country_comparison,PRT.end_year,True,2020,False
+Q018,country_comparison,PRT.end_value,True,,False
+Q018,country_comparison,PRT.n_obs,True,20,False
+Q018,country_comparison,PRT.missing_years,True,1 missing,False
+Q018,country_comparison,FRA.start_year,True,2000,False
+Q018,country_comparison,FRA.start_value,True,,False
+Q018,country_comparison,FRA.end_year,True,2020,False
+Q018,country_comparison,FRA.end_value,True,,False
+Q018,country_comparison,FRA.n_obs,True,20,False
+Q018,country_comparison,FRA.missing_years,True,1 missing,False
+Q018,country_comparison,chart_type,True,"got multi_line, expected multi_line",False
+Q019,country_comparison,PRT.start_year,True,2020,False
+Q019,country_comparison,PRT.start_value,True,,False
+Q019,country_comparison,PRT.end_year,True,2020,False
+Q019,country_comparison,PRT.end_value,True,,False
+Q019,country_comparison,PRT.n_obs,True,1,False
+Q019,country_comparison,PRT.missing_years,True,0 missing,False
+Q019,country_comparison,ESP.start_year,True,2020,False
+Q019,country_comparison,ESP.start_value,True,,False
+Q019,country_comparison,ESP.end_year,True,2020,False
+Q019,country_comparison,ESP.end_value,True,,False
+Q019,country_comparison,ESP.n_obs,True,1,False
+Q019,country_comparison,ESP.missing_years,True,0 missing,False
+Q019,country_comparison,difference,True,-0.9024000000000001,False
+Q019,country_comparison,chart_type,True,"got bar, expected bar",False
+Q020,multi_country_comparison,PRT.start_year,True,1960,False
+Q020,multi_country_comparison,PRT.start_value,True,,False
+Q020,multi_country_comparison,PRT.end_year,True,2024,False
+Q020,multi_country_comparison,PRT.end_value,True,,False
+Q020,multi_country_comparison,PRT.n_obs,True,65,False
+Q020,multi_country_comparison,ESP.start_year,True,1960,False
+Q020,multi_country_comparison,ESP.start_value,True,,False
+Q020,multi_country_comparison,ESP.end_year,True,2024,False
+Q020,multi_country_comparison,ESP.end_value,True,,False
+Q020,multi_country_comparison,ESP.n_obs,True,65,False
+Q020,multi_country_comparison,FRA.start_year,True,1960,False
+Q020,multi_country_comparison,FRA.start_value,True,,False
+Q020,multi_country_comparison,FRA.end_year,True,2024,False
+Q020,multi_country_comparison,FRA.end_value,True,,False
+Q020,multi_country_comparison,FRA.n_obs,True,65,False
+Q020,multi_country_comparison,DEU.start_year,True,1960,False
+Q020,multi_country_comparison,DEU.start_value,True,,False
+Q020,multi_country_comparison,DEU.end_year,True,2024,False
+Q020,multi_country_comparison,DEU.end_value,True,,False
+Q020,multi_country_comparison,DEU.n_obs,True,65,False
+Q020,multi_country_comparison,chart_type,True,"got multi_line, expected multi_line",False
+Q021,multi_country_comparison,PRT.start_year,True,2010,False
+Q021,multi_country_comparison,PRT.start_value,True,,False
+Q021,multi_country_comparison,PRT.end_year,True,2024,False
+Q021,multi_country_comparison,PRT.end_value,True,,False
+Q021,multi_country_comparison,PRT.n_obs,True,15,False
+Q021,multi_country_comparison,PRT.missing_years,True,0 missing,False
+Q021,multi_country_comparison,ESP.start_year,True,2010,False
+Q021,multi_country_comparison,ESP.start_value,True,,False
+Q021,multi_country_comparison,ESP.end_year,True,2024,False
+Q021,multi_country_comparison,ESP.end_value,True,,False
+Q021,multi_country_comparison,ESP.n_obs,True,15,False
+Q021,multi_country_comparison,ESP.missing_years,True,0 missing,False
+Q021,multi_country_comparison,FRA.start_year,True,2010,False
+Q021,multi_country_comparison,FRA.start_value,True,,False
+Q021,multi_country_comparison,FRA.end_year,True,2024,False
+Q021,multi_country_comparison,FRA.end_value,True,,False
+Q021,multi_country_comparison,FRA.n_obs,True,15,False
+Q021,multi_country_comparison,FRA.missing_years,True,0 missing,False
+Q021,multi_country_comparison,DEU.start_year,True,2010,False
+Q021,multi_country_comparison,DEU.start_value,True,,False
+Q021,multi_country_comparison,DEU.end_year,True,2024,False
+Q021,multi_country_comparison,DEU.end_value,True,,False
+Q021,multi_country_comparison,DEU.n_obs,True,15,False
+Q021,multi_country_comparison,DEU.missing_years,True,0 missing,False
+Q021,multi_country_comparison,chart_type,True,"got multi_line, expected multi_line",False
+Q022,multi_country_comparison,PRT.start_year,True,2015,False
+Q022,multi_country_comparison,PRT.start_value,True,,False
+Q022,multi_country_comparison,PRT.end_year,True,2015,False
+Q022,multi_country_comparison,PRT.end_value,True,,False
+Q022,multi_country_comparison,PRT.n_obs,True,1,False
+Q022,multi_country_comparison,PRT.missing_years,True,0 missing,False
+Q022,multi_country_comparison,ESP.start_year,True,2015,False
+Q022,multi_country_comparison,ESP.start_value,True,,False
+Q022,multi_country_comparison,ESP.end_year,True,2015,False
+Q022,multi_country_comparison,ESP.end_value,True,,False
+Q022,multi_country_comparison,ESP.n_obs,True,1,False
+Q022,multi_country_comparison,ESP.missing_years,True,0 missing,False
+Q022,multi_country_comparison,FRA.start_year,True,2015,False
+Q022,multi_country_comparison,FRA.start_value,True,,False
+Q022,multi_country_comparison,FRA.end_year,True,2015,False
+Q022,multi_country_comparison,FRA.end_value,True,,False
+Q022,multi_country_comparison,FRA.n_obs,True,1,False
+Q022,multi_country_comparison,FRA.missing_years,True,0 missing,False
+Q022,multi_country_comparison,DEU.start_year,True,2015,False
+Q022,multi_country_comparison,DEU.start_value,True,,False
+Q022,multi_country_comparison,DEU.end_year,True,2015,False
+Q022,multi_country_comparison,DEU.end_value,True,,False
+Q022,multi_country_comparison,DEU.n_obs,True,1,False
+Q022,multi_country_comparison,DEU.missing_years,True,0 missing,False
+Q022,multi_country_comparison,chart_type,True,"got bar, expected bar",False
+Q023,ranking,ranking_values,True,"got [('COD', 96.3), ('SOM', 95.4), ('LBR', 93.2)].. want [('COD', 96.3), ('SOM', 95.4), ('LBR', 93.2)]..",False
+Q023,ranking,ranking_economies,True,,False
+Q023,ranking,ranking_tie_reported,True,notes=[],False
+Q023,ranking,chart_type,True,"got hbar, expected hbar",False
+Q024,ranking,ranking_values,True,"got [('MCO', 85.746), ('SMR', 85.708), ('LIE', 84.122)].. want [('MCO', 85.746), ('SMR', 85.708), ('LIE', 84.122)]..",False
+Q024,ranking,ranking_economies,True,,False
+Q024,ranking,ranking_tie_reported,True,notes=[],False
+Q024,ranking,chart_type,True,"got hbar, expected hbar",False
+Q025,ranking,ranking_values,True,"got [('SMR', 1.5), ('EST', 2.4), ('FIN', 2.4)].. want [('SMR', 1.5), ('EST', 2.4), ('FIN', 2.4)]..",False
+Q025,ranking,ranking_economies,True,"tied set ['EST', 'FIN', 'JPN', 'LUX', 'NOR', 'SGP', 'SVN']",False
+Q025,ranking,ranking_tie_reported,True,notes=['Tie at the cut-off: 7 economies share the value 2.4; only 5 are listed.'],False
+Q025,ranking,chart_type,True,"got hbar, expected hbar",False
+Q026,ranking,ranking_values,True,"got [('SGP', 2.2623), ('LUX', 2.1456), ('CHE', 2.0409)].. want [('SGP', 2.2623), ('LUX', 2.1456), ('CHE', 2.0409)]..",False
+Q026,ranking,ranking_economies,True,,False
+Q026,ranking,ranking_tie_reported,True,notes=[],False
+Q026,ranking,chart_type,True,"got hbar, expected hbar",False
+Q027,average,PRT.mean,True,79.37456666666667,False
+Q027,average,PRT.n_obs,True,21,False
+Q027,average,chart_type,True,"got line, expected line",False
+Q028,average,ESP.mean,True,1.0911,False
+Q028,average,ESP.n_obs,True,10,False
+Q028,average,chart_type,True,"got line, expected line",False
+Q029,definition,indicator_name,True,Government Effectiveness - Governance estimate (approx. -2.5 to +2.5),False
+Q029,definition,chart_type,True,"got none, expected none",False
+Q029,definition,definition_text_available,False,"KNOWN GAP: definition not in workbook, to be sourced",True
+Q030,definition,indicator_name,True,Renewable energy consumption (% of total final energy consumption),False
+Q030,definition,chart_type,True,"got none, expected none",False
+Q030,definition,definition_text_available,False,"KNOWN GAP: definition not in workbook, to be sourced",True
+Q031,definition,indicator_name,True,Voice and Accountability - Governance estimate (approx. -2.5 to +2.5),False
+Q031,definition,chart_type,True,"got none, expected none",False
+Q031,definition,definition_text_available,False,"KNOWN GAP: definition not in workbook, to be sourced",True
+Q032,ambiguous_indicator,PRT.start_year,True,1990,False
+Q032,ambiguous_indicator,PRT.start_value,True,,False
+Q032,ambiguous_indicator,PRT.end_year,True,2021,False
+Q032,ambiguous_indicator,PRT.end_value,True,,False
+Q032,ambiguous_indicator,PRT.n_obs,True,32,False
+Q032,ambiguous_indicator,chart_type,True,"got line, expected line",False
+Q033,ambiguous_indicator,PRT.start_year,True,1996,False
+Q033,ambiguous_indicator,PRT.start_value,True,,False
+Q033,ambiguous_indicator,PRT.end_year,True,2024,False
+Q033,ambiguous_indicator,PRT.end_value,True,,False
+Q033,ambiguous_indicator,PRT.n_obs,True,26,False
+Q033,ambiguous_indicator,chart_type,True,"got line, expected line",False
+Q034,ambiguous_indicator,ESP.start_year,True,1990,False
+Q034,ambiguous_indicator,ESP.start_value,True,,False
+Q034,ambiguous_indicator,ESP.end_year,True,2021,False
+Q034,ambiguous_indicator,ESP.end_value,True,,False
+Q034,ambiguous_indicator,ESP.n_obs,True,32,False
+Q034,ambiguous_indicator,chart_type,True,"got line, expected line",False
+Q035,paraphrase,ESP.latest_year,True,2024,False
+Q035,paraphrase,ESP.latest_value,True,,False
+Q035,paraphrase,chart_type,True,"got none, expected none",False
+Q036,paraphrase,BRA.value,True,58.328,False
+Q036,paraphrase,chart_type,True,"got none, expected none",False
+Q037,paraphrase,DEU.value,True,4.2,False
+Q037,paraphrase,chart_type,True,"got none, expected none",False
+Q038,paraphrase,DEU.value,True,696.5002,False
+Q038,paraphrase,chart_type,True,"got none, expected none",False
+Q039,missing_year,PRT.unavailable,True,no_data_for_period,False
+Q039,missing_year,PRT.first_year,True,1996,False
+Q039,missing_year,PRT.last_year,True,2024,False
+Q039,missing_year,chart_type,True,"got none, expected none",False
+Q040,missing_year,PRT.unavailable,True,no_data_for_period,False
+Q040,missing_year,PRT.first_year,True,1990,False
+Q040,missing_year,PRT.last_year,True,2021,False
+Q040,missing_year,chart_type,True,"got none, expected none",False
+Q041,missing_year,PRT.unavailable,True,no_data_for_period,False
+Q041,missing_year,PRT.first_year,True,2003,False
+Q041,missing_year,PRT.last_year,True,2023,False
+Q041,missing_year,chart_type,True,"got none, expected none",False
+Q042,missing_combination,PRT.unavailable,True,no_data_for_indicator,False
+Q042,missing_combination,PRT.first_year,True,None,False
+Q042,missing_combination,PRT.last_year,True,None,False
+Q042,missing_combination,chart_type,True,"got none, expected none",False
+Q043,missing_combination,PRT.unavailable,True,no_data_for_indicator,False
+Q043,missing_combination,PRT.first_year,True,None,False
+Q043,missing_combination,PRT.last_year,True,None,False
+Q043,missing_combination,chart_type,True,"got none, expected none",False
+Q044,out_of_scope,skipped_needs_retrieval_layer,True,no gold indicator (out of scope),False
+Q044,out_of_scope,chart_type,True,"got none, expected none",False

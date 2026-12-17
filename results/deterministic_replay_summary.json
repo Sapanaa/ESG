@@ -1,0 +1,28 @@
+{
+  "n_questions": 44,
+  "n_checks": 263,
+  "checks_passed": 263,
+  "questions_all_checks_passed": 44,
+  "known_gaps": [
+    {
+      "question_id": "Q029",
+      "check": "definition_text_available"
+    },
+    {
+      "question_id": "Q030",
+      "check": "definition_text_available"
+    },
+    {
+      "question_id": "Q031",
+      "check": "definition_text_available"
+    }
+  ],
+  "failed_checks": [],
+  "country_extraction_correct": 44,
+  "country_extraction_failures": [],
+  "data_provenance": {
+    "workbook_sha256": "7f18d62be2e62eb96b9909adcf91c270e2150f8178b6c5f774cefbb93cd2b517",
+    "fetched_at_utc": "2026-12-16T13:38:21+00:00",
+    "n_non_null": 1157065
+  }
+}
