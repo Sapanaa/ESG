@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 data/raw/esg_portal.xlsx
 .DS_Store
+data
