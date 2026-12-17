@@ -3,4 +3,8 @@ __pycache__/
 *.pyc
 data/raw/esg_portal.xlsx
 .DS_Store
-data
+data/processed/*.csv
+data/processed/*.parquet
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.json
