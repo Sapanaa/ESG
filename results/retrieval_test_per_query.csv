@@ -1,0 +1,577 @@
+config,setting,query_id,gold_rank,rr
+1 BM25,core_in_core,R003,1,1.0
+1 BM25,core_in_core,R004,1,1.0
+1 BM25,core_in_core,R008,1,1.0
+1 BM25,core_in_core,R009,1,1.0
+1 BM25,core_in_core,R011,1,1.0
+1 BM25,core_in_core,R016,28,0.03571428571428571
+1 BM25,core_in_core,R017,1,1.0
+1 BM25,core_in_core,R018,1,1.0
+1 BM25,core_in_core,R022,2,0.5
+1 BM25,core_in_core,R024,1,1.0
+1 BM25,core_in_core,R026,1,1.0
+1 BM25,core_in_core,R031,1,1.0
+1 BM25,core_in_core,R032,1,1.0
+1 BM25,core_in_core,R035,1,1.0
+1 BM25,core_in_core,R036,1,1.0
+1 BM25,core_in_core,R038,1,1.0
+1 BM25,core_in_core,R039,1,1.0
+1 BM25,core_in_core,R046,1,1.0
+1 BM25,core_in_core,R047,1,1.0
+1 BM25,core_in_core,R053,1,1.0
+1 BM25,core_in_core,R054,3,0.3333333333333333
+1 BM25,core_in_core,R055,1,1.0
+1 BM25,core_in_core,R060,10,0.1
+1 BM25,core_in_core,R061,1,1.0
+1 BM25,core_in_core,R063,1,1.0
+1 BM25,core_in_core,R064,2,0.5
+1 BM25,core_in_core,R067,1,1.0
+1 BM25,core_in_core,R069,16,0.0625
+1 BM25,core_in_core,R071,1,1.0
+1 BM25,core_in_core,R073,1,1.0
+1 BM25,core_in_core,R077,1,1.0
+1 BM25,core_in_core,R078,2,0.5
+1 BM25,core_in_core,R079,6,0.16666666666666666
+1 BM25,core_in_core,R084,1,1.0
+1 BM25,core_in_core,R086,1,1.0
+1 BM25,core_in_core,R088,3,0.3333333333333333
+1 BM25,core_in_core,R092,1,1.0
+1 BM25,core_in_core,R093,1,1.0
+1 BM25,core_in_core,R097,3,0.3333333333333333
+1 BM25,core_in_core,R099,1,1.0
+1 BM25,core_in_core,R101,1,1.0
+1 BM25,core_in_core,R103,1,1.0
+1 BM25,core_in_core,R107,1,1.0
+1 BM25,core_in_core,R109,50,0.02
+1 BM25,core_in_core,R112,1,1.0
+1 BM25,core_in_core,R116,1,1.0
+1 BM25,core_in_core,R118,1,1.0
+1 BM25,core_in_core,R120,1,1.0
+1 BM25,core_in_core,R121,71,0.014084507042253521
+1 BM25,core_in_core,R125,1,1.0
+1 BM25,core_in_core,R126,1,1.0
+1 BM25,core_in_core,R128,40,0.025
+1 BM25,core_in_core,R133,42,0.023809523809523808
+1 BM25,core_in_core,R135,1,1.0
+1 BM25,core_in_core,R137,1,1.0
+1 BM25,core_in_core,R140,1,1.0
+1 BM25,core_in_core,R141,1,1.0
+1 BM25,core_in_core,R142,42,0.023809523809523808
+1 BM25,core_in_core,R146,1,1.0
+1 BM25,core_in_core,R148,39,0.02564102564102564
+1 BM25,core_in_core,R150,1,1.0
+1 BM25,core_in_core,R154,43,0.023255813953488372
+1 BM25,core_in_core,R156,1,1.0
+1 BM25,core_in_core,R158,73,0.0136986301369863
+1 BM25,core_in_core,R160,1,1.0
+1 BM25,core_in_core,R164,8,0.125
+1 BM25,core_in_core,R165,1,1.0
+1 BM25,core_in_core,R169,3,0.3333333333333333
+1 BM25,core_in_core,R171,1,1.0
+1 BM25,core_in_core,R172,1,1.0
+1 BM25,core_in_core,R174,75,0.013333333333333334
+1 BM25,core_in_core,R180,1,1.0
+1 BM25,core_in_core,R181,1,1.0
+1 BM25,core_in_core,R182,1,1.0
+1 BM25,core_in_core,R186,1,1.0
+1 BM25,core_in_core,R188,1,1.0
+1 BM25,core_in_core,R190,1,1.0
+1 BM25,core_in_core,R194,68,0.014705882352941176
+1 BM25,core_in_core,R196,1,1.0
+1 BM25,core_in_core,R197,2,0.5
+1 BM25,core_in_core,R202,71,0.014084507042253521
+1 BM25,core_in_core,R205,1,1.0
+1 BM25,core_in_core,R208,1,1.0
+1 BM25,core_in_core,R211,60,0.016666666666666666
+1 BM25,core_in_core,R213,1,1.0
+1 BM25,core_in_core,R214,1,1.0
+1 BM25,core_in_core,R215,1,1.0
+1 BM25,core_in_core,R219,1,1.0
+1 BM25,core_in_core,R223,1,1.0
+1 BM25,core_in_core,R224,1,1.0
+1 BM25,core_in_core,R228,1,1.0
+1 BM25,core_in_core,R229,2,0.5
+1 BM25,core_in_core,R230,63,0.015873015873015872
+1 BM25,core_in_core,R234,1,1.0
+1 BM25,core_in_core,R236,4,0.25
+1 BM25,core_in_core,R238,1,1.0
+2 TF-IDF char 3-5,core_in_core,R003,1,1.0
+2 TF-IDF char 3-5,core_in_core,R004,1,1.0
+2 TF-IDF char 3-5,core_in_core,R008,1,1.0
+2 TF-IDF char 3-5,core_in_core,R009,1,1.0
+2 TF-IDF char 3-5,core_in_core,R011,2,0.5
+2 TF-IDF char 3-5,core_in_core,R016,44,0.022727272727272728
+2 TF-IDF char 3-5,core_in_core,R017,1,1.0
+2 TF-IDF char 3-5,core_in_core,R018,1,1.0
+2 TF-IDF char 3-5,core_in_core,R022,1,1.0
+2 TF-IDF char 3-5,core_in_core,R024,1,1.0
+2 TF-IDF char 3-5,core_in_core,R026,1,1.0
+2 TF-IDF char 3-5,core_in_core,R031,1,1.0
+2 TF-IDF char 3-5,core_in_core,R032,1,1.0
+2 TF-IDF char 3-5,core_in_core,R035,1,1.0
+2 TF-IDF char 3-5,core_in_core,R036,1,1.0
+2 TF-IDF char 3-5,core_in_core,R038,1,1.0
+2 TF-IDF char 3-5,core_in_core,R039,1,1.0
+2 TF-IDF char 3-5,core_in_core,R046,1,1.0
+2 TF-IDF char 3-5,core_in_core,R047,1,1.0
+2 TF-IDF char 3-5,core_in_core,R053,2,0.5
+2 TF-IDF char 3-5,core_in_core,R054,2,0.5
+2 TF-IDF char 3-5,core_in_core,R055,1,1.0
+2 TF-IDF char 3-5,core_in_core,R060,43,0.023255813953488372
+2 TF-IDF char 3-5,core_in_core,R061,1,1.0
+2 TF-IDF char 3-5,core_in_core,R063,1,1.0
+2 TF-IDF char 3-5,core_in_core,R064,3,0.3333333333333333
+2 TF-IDF char 3-5,core_in_core,R067,1,1.0
+2 TF-IDF char 3-5,core_in_core,R069,39,0.02564102564102564
+2 TF-IDF char 3-5,core_in_core,R071,1,1.0
+2 TF-IDF char 3-5,core_in_core,R073,1,1.0
+2 TF-IDF char 3-5,core_in_core,R077,1,1.0
+2 TF-IDF char 3-5,core_in_core,R078,2,0.5
+2 TF-IDF char 3-5,core_in_core,R079,42,0.023809523809523808
+2 TF-IDF char 3-5,core_in_core,R084,1,1.0
+2 TF-IDF char 3-5,core_in_core,R086,1,1.0
+2 TF-IDF char 3-5,core_in_core,R088,3,0.3333333333333333
+2 TF-IDF char 3-5,core_in_core,R092,1,1.0
+2 TF-IDF char 3-5,core_in_core,R093,1,1.0
+2 TF-IDF char 3-5,core_in_core,R097,2,0.5
+2 TF-IDF char 3-5,core_in_core,R099,1,1.0
+2 TF-IDF char 3-5,core_in_core,R101,1,1.0
+2 TF-IDF char 3-5,core_in_core,R103,1,1.0
+2 TF-IDF char 3-5,core_in_core,R107,1,1.0
+2 TF-IDF char 3-5,core_in_core,R109,38,0.02631578947368421
+2 TF-IDF char 3-5,core_in_core,R112,1,1.0
+2 TF-IDF char 3-5,core_in_core,R116,1,1.0
+2 TF-IDF char 3-5,core_in_core,R118,1,1.0
+2 TF-IDF char 3-5,core_in_core,R120,1,1.0
+2 TF-IDF char 3-5,core_in_core,R121,16,0.0625
+2 TF-IDF char 3-5,core_in_core,R125,1,1.0
+2 TF-IDF char 3-5,core_in_core,R126,1,1.0
+2 TF-IDF char 3-5,core_in_core,R128,56,0.017857142857142856
+2 TF-IDF char 3-5,core_in_core,R133,8,0.125
+2 TF-IDF char 3-5,core_in_core,R135,1,1.0
+2 TF-IDF char 3-5,core_in_core,R137,1,1.0
+2 TF-IDF char 3-5,core_in_core,R140,2,0.5
+2 TF-IDF char 3-5,core_in_core,R141,1,1.0
+2 TF-IDF char 3-5,core_in_core,R142,73,0.0136986301369863
+2 TF-IDF char 3-5,core_in_core,R146,1,1.0
+2 TF-IDF char 3-5,core_in_core,R148,2,0.5
+2 TF-IDF char 3-5,core_in_core,R150,1,1.0
+2 TF-IDF char 3-5,core_in_core,R154,37,0.02702702702702703
+2 TF-IDF char 3-5,core_in_core,R156,1,1.0
+2 TF-IDF char 3-5,core_in_core,R158,1,1.0
+2 TF-IDF char 3-5,core_in_core,R160,1,1.0
+2 TF-IDF char 3-5,core_in_core,R164,1,1.0
+2 TF-IDF char 3-5,core_in_core,R165,1,1.0
+2 TF-IDF char 3-5,core_in_core,R169,4,0.25
+2 TF-IDF char 3-5,core_in_core,R171,1,1.0
+2 TF-IDF char 3-5,core_in_core,R172,1,1.0
+2 TF-IDF char 3-5,core_in_core,R174,2,0.5
+2 TF-IDF char 3-5,core_in_core,R180,1,1.0
+2 TF-IDF char 3-5,core_in_core,R181,1,1.0
+2 TF-IDF char 3-5,core_in_core,R182,1,1.0
+2 TF-IDF char 3-5,core_in_core,R186,1,1.0
+2 TF-IDF char 3-5,core_in_core,R188,1,1.0
+2 TF-IDF char 3-5,core_in_core,R190,1,1.0
+2 TF-IDF char 3-5,core_in_core,R194,1,1.0
+2 TF-IDF char 3-5,core_in_core,R196,1,1.0
+2 TF-IDF char 3-5,core_in_core,R197,2,0.5
+2 TF-IDF char 3-5,core_in_core,R202,6,0.16666666666666666
+2 TF-IDF char 3-5,core_in_core,R205,1,1.0
+2 TF-IDF char 3-5,core_in_core,R208,1,1.0
+2 TF-IDF char 3-5,core_in_core,R211,6,0.16666666666666666
+2 TF-IDF char 3-5,core_in_core,R213,1,1.0
+2 TF-IDF char 3-5,core_in_core,R214,1,1.0
+2 TF-IDF char 3-5,core_in_core,R215,1,1.0
+2 TF-IDF char 3-5,core_in_core,R219,1,1.0
+2 TF-IDF char 3-5,core_in_core,R223,1,1.0
+2 TF-IDF char 3-5,core_in_core,R224,1,1.0
+2 TF-IDF char 3-5,core_in_core,R228,1,1.0
+2 TF-IDF char 3-5,core_in_core,R229,10,0.1
+2 TF-IDF char 3-5,core_in_core,R230,75,0.013333333333333334
+2 TF-IDF char 3-5,core_in_core,R234,1,1.0
+2 TF-IDF char 3-5,core_in_core,R236,4,0.25
+2 TF-IDF char 3-5,core_in_core,R238,1,1.0
+3 Dense BGE-small,core_in_core,R003,1,1.0
+3 Dense BGE-small,core_in_core,R004,1,1.0
+3 Dense BGE-small,core_in_core,R008,1,1.0
+3 Dense BGE-small,core_in_core,R009,1,1.0
+3 Dense BGE-small,core_in_core,R011,3,0.3333333333333333
+3 Dense BGE-small,core_in_core,R016,1,1.0
+3 Dense BGE-small,core_in_core,R017,1,1.0
+3 Dense BGE-small,core_in_core,R018,1,1.0
+3 Dense BGE-small,core_in_core,R022,1,1.0
+3 Dense BGE-small,core_in_core,R024,1,1.0
+3 Dense BGE-small,core_in_core,R026,1,1.0
+3 Dense BGE-small,core_in_core,R031,2,0.5
+3 Dense BGE-small,core_in_core,R032,1,1.0
+3 Dense BGE-small,core_in_core,R035,2,0.5
+3 Dense BGE-small,core_in_core,R036,1,1.0
+3 Dense BGE-small,core_in_core,R038,1,1.0
+3 Dense BGE-small,core_in_core,R039,1,1.0
+3 Dense BGE-small,core_in_core,R046,1,1.0
+3 Dense BGE-small,core_in_core,R047,1,1.0
+3 Dense BGE-small,core_in_core,R053,1,1.0
+3 Dense BGE-small,core_in_core,R054,5,0.2
+3 Dense BGE-small,core_in_core,R055,1,1.0
+3 Dense BGE-small,core_in_core,R060,1,1.0
+3 Dense BGE-small,core_in_core,R061,1,1.0
+3 Dense BGE-small,core_in_core,R063,1,1.0
+3 Dense BGE-small,core_in_core,R064,2,0.5
+3 Dense BGE-small,core_in_core,R067,1,1.0
+3 Dense BGE-small,core_in_core,R069,3,0.3333333333333333
+3 Dense BGE-small,core_in_core,R071,1,1.0
+3 Dense BGE-small,core_in_core,R073,1,1.0
+3 Dense BGE-small,core_in_core,R077,1,1.0
+3 Dense BGE-small,core_in_core,R078,1,1.0
+3 Dense BGE-small,core_in_core,R079,3,0.3333333333333333
+3 Dense BGE-small,core_in_core,R084,1,1.0
+3 Dense BGE-small,core_in_core,R086,1,1.0
+3 Dense BGE-small,core_in_core,R088,2,0.5
+3 Dense BGE-small,core_in_core,R092,1,1.0
+3 Dense BGE-small,core_in_core,R093,1,1.0
+3 Dense BGE-small,core_in_core,R097,2,0.5
+3 Dense BGE-small,core_in_core,R099,1,1.0
+3 Dense BGE-small,core_in_core,R101,1,1.0
+3 Dense BGE-small,core_in_core,R103,2,0.5
+3 Dense BGE-small,core_in_core,R107,1,1.0
+3 Dense BGE-small,core_in_core,R109,1,1.0
+3 Dense BGE-small,core_in_core,R112,1,1.0
+3 Dense BGE-small,core_in_core,R116,1,1.0
+3 Dense BGE-small,core_in_core,R118,1,1.0
+3 Dense BGE-small,core_in_core,R120,1,1.0
+3 Dense BGE-small,core_in_core,R121,1,1.0
+3 Dense BGE-small,core_in_core,R125,1,1.0
+3 Dense BGE-small,core_in_core,R126,1,1.0
+3 Dense BGE-small,core_in_core,R128,1,1.0
+3 Dense BGE-small,core_in_core,R133,5,0.2
+3 Dense BGE-small,core_in_core,R135,1,1.0
+3 Dense BGE-small,core_in_core,R137,1,1.0
+3 Dense BGE-small,core_in_core,R140,1,1.0
+3 Dense BGE-small,core_in_core,R141,1,1.0
+3 Dense BGE-small,core_in_core,R142,1,1.0
+3 Dense BGE-small,core_in_core,R146,1,1.0
+3 Dense BGE-small,core_in_core,R148,1,1.0
+3 Dense BGE-small,core_in_core,R150,1,1.0
+3 Dense BGE-small,core_in_core,R154,2,0.5
+3 Dense BGE-small,core_in_core,R156,1,1.0
+3 Dense BGE-small,core_in_core,R158,4,0.25
+3 Dense BGE-small,core_in_core,R160,1,1.0
+3 Dense BGE-small,core_in_core,R164,1,1.0
+3 Dense BGE-small,core_in_core,R165,1,1.0
+3 Dense BGE-small,core_in_core,R169,1,1.0
+3 Dense BGE-small,core_in_core,R171,1,1.0
+3 Dense BGE-small,core_in_core,R172,1,1.0
+3 Dense BGE-small,core_in_core,R174,1,1.0
+3 Dense BGE-small,core_in_core,R180,1,1.0
+3 Dense BGE-small,core_in_core,R181,1,1.0
+3 Dense BGE-small,core_in_core,R182,1,1.0
+3 Dense BGE-small,core_in_core,R186,1,1.0
+3 Dense BGE-small,core_in_core,R188,1,1.0
+3 Dense BGE-small,core_in_core,R190,1,1.0
+3 Dense BGE-small,core_in_core,R194,1,1.0
+3 Dense BGE-small,core_in_core,R196,1,1.0
+3 Dense BGE-small,core_in_core,R197,1,1.0
+3 Dense BGE-small,core_in_core,R202,1,1.0
+3 Dense BGE-small,core_in_core,R205,1,1.0
+3 Dense BGE-small,core_in_core,R208,1,1.0
+3 Dense BGE-small,core_in_core,R211,1,1.0
+3 Dense BGE-small,core_in_core,R213,1,1.0
+3 Dense BGE-small,core_in_core,R214,1,1.0
+3 Dense BGE-small,core_in_core,R215,1,1.0
+3 Dense BGE-small,core_in_core,R219,1,1.0
+3 Dense BGE-small,core_in_core,R223,2,0.5
+3 Dense BGE-small,core_in_core,R224,1,1.0
+3 Dense BGE-small,core_in_core,R228,1,1.0
+3 Dense BGE-small,core_in_core,R229,30,0.03333333333333333
+3 Dense BGE-small,core_in_core,R230,56,0.017857142857142856
+3 Dense BGE-small,core_in_core,R234,1,1.0
+3 Dense BGE-small,core_in_core,R236,2,0.5
+3 Dense BGE-small,core_in_core,R238,1,1.0
+4 Dense MiniLM-L6,core_in_core,R003,1,1.0
+4 Dense MiniLM-L6,core_in_core,R004,1,1.0
+4 Dense MiniLM-L6,core_in_core,R008,1,1.0
+4 Dense MiniLM-L6,core_in_core,R009,1,1.0
+4 Dense MiniLM-L6,core_in_core,R011,3,0.3333333333333333
+4 Dense MiniLM-L6,core_in_core,R016,1,1.0
+4 Dense MiniLM-L6,core_in_core,R017,1,1.0
+4 Dense MiniLM-L6,core_in_core,R018,1,1.0
+4 Dense MiniLM-L6,core_in_core,R022,1,1.0
+4 Dense MiniLM-L6,core_in_core,R024,1,1.0
+4 Dense MiniLM-L6,core_in_core,R026,1,1.0
+4 Dense MiniLM-L6,core_in_core,R031,2,0.5
+4 Dense MiniLM-L6,core_in_core,R032,2,0.5
+4 Dense MiniLM-L6,core_in_core,R035,1,1.0
+4 Dense MiniLM-L6,core_in_core,R036,1,1.0
+4 Dense MiniLM-L6,core_in_core,R038,1,1.0
+4 Dense MiniLM-L6,core_in_core,R039,1,1.0
+4 Dense MiniLM-L6,core_in_core,R046,1,1.0
+4 Dense MiniLM-L6,core_in_core,R047,1,1.0
+4 Dense MiniLM-L6,core_in_core,R053,3,0.3333333333333333
+4 Dense MiniLM-L6,core_in_core,R054,5,0.2
+4 Dense MiniLM-L6,core_in_core,R055,1,1.0
+4 Dense MiniLM-L6,core_in_core,R060,1,1.0
+4 Dense MiniLM-L6,core_in_core,R061,1,1.0
+4 Dense MiniLM-L6,core_in_core,R063,1,1.0
+4 Dense MiniLM-L6,core_in_core,R064,5,0.2
+4 Dense MiniLM-L6,core_in_core,R067,1,1.0
+4 Dense MiniLM-L6,core_in_core,R069,5,0.2
+4 Dense MiniLM-L6,core_in_core,R071,1,1.0
+4 Dense MiniLM-L6,core_in_core,R073,1,1.0
+4 Dense MiniLM-L6,core_in_core,R077,1,1.0
+4 Dense MiniLM-L6,core_in_core,R078,1,1.0
+4 Dense MiniLM-L6,core_in_core,R079,3,0.3333333333333333
+4 Dense MiniLM-L6,core_in_core,R084,1,1.0
+4 Dense MiniLM-L6,core_in_core,R086,1,1.0
+4 Dense MiniLM-L6,core_in_core,R088,3,0.3333333333333333
+4 Dense MiniLM-L6,core_in_core,R092,1,1.0
+4 Dense MiniLM-L6,core_in_core,R093,1,1.0
+4 Dense MiniLM-L6,core_in_core,R097,2,0.5
+4 Dense MiniLM-L6,core_in_core,R099,1,1.0
+4 Dense MiniLM-L6,core_in_core,R101,1,1.0
+4 Dense MiniLM-L6,core_in_core,R103,3,0.3333333333333333
+4 Dense MiniLM-L6,core_in_core,R107,1,1.0
+4 Dense MiniLM-L6,core_in_core,R109,1,1.0
+4 Dense MiniLM-L6,core_in_core,R112,1,1.0
+4 Dense MiniLM-L6,core_in_core,R116,1,1.0
+4 Dense MiniLM-L6,core_in_core,R118,1,1.0
+4 Dense MiniLM-L6,core_in_core,R120,1,1.0
+4 Dense MiniLM-L6,core_in_core,R121,1,1.0
+4 Dense MiniLM-L6,core_in_core,R125,1,1.0
+4 Dense MiniLM-L6,core_in_core,R126,1,1.0
+4 Dense MiniLM-L6,core_in_core,R128,1,1.0
+4 Dense MiniLM-L6,core_in_core,R133,3,0.3333333333333333
+4 Dense MiniLM-L6,core_in_core,R135,1,1.0
+4 Dense MiniLM-L6,core_in_core,R137,1,1.0
+4 Dense MiniLM-L6,core_in_core,R140,1,1.0
+4 Dense MiniLM-L6,core_in_core,R141,1,1.0
+4 Dense MiniLM-L6,core_in_core,R142,1,1.0
+4 Dense MiniLM-L6,core_in_core,R146,1,1.0
+4 Dense MiniLM-L6,core_in_core,R148,1,1.0
+4 Dense MiniLM-L6,core_in_core,R150,1,1.0
+4 Dense MiniLM-L6,core_in_core,R154,1,1.0
+4 Dense MiniLM-L6,core_in_core,R156,1,1.0
+4 Dense MiniLM-L6,core_in_core,R158,1,1.0
+4 Dense MiniLM-L6,core_in_core,R160,1,1.0
+4 Dense MiniLM-L6,core_in_core,R164,1,1.0
+4 Dense MiniLM-L6,core_in_core,R165,1,1.0
+4 Dense MiniLM-L6,core_in_core,R169,1,1.0
+4 Dense MiniLM-L6,core_in_core,R171,1,1.0
+4 Dense MiniLM-L6,core_in_core,R172,1,1.0
+4 Dense MiniLM-L6,core_in_core,R174,1,1.0
+4 Dense MiniLM-L6,core_in_core,R180,1,1.0
+4 Dense MiniLM-L6,core_in_core,R181,1,1.0
+4 Dense MiniLM-L6,core_in_core,R182,1,1.0
+4 Dense MiniLM-L6,core_in_core,R186,1,1.0
+4 Dense MiniLM-L6,core_in_core,R188,1,1.0
+4 Dense MiniLM-L6,core_in_core,R190,1,1.0
+4 Dense MiniLM-L6,core_in_core,R194,1,1.0
+4 Dense MiniLM-L6,core_in_core,R196,1,1.0
+4 Dense MiniLM-L6,core_in_core,R197,1,1.0
+4 Dense MiniLM-L6,core_in_core,R202,1,1.0
+4 Dense MiniLM-L6,core_in_core,R205,1,1.0
+4 Dense MiniLM-L6,core_in_core,R208,1,1.0
+4 Dense MiniLM-L6,core_in_core,R211,1,1.0
+4 Dense MiniLM-L6,core_in_core,R213,1,1.0
+4 Dense MiniLM-L6,core_in_core,R214,1,1.0
+4 Dense MiniLM-L6,core_in_core,R215,1,1.0
+4 Dense MiniLM-L6,core_in_core,R219,1,1.0
+4 Dense MiniLM-L6,core_in_core,R223,2,0.5
+4 Dense MiniLM-L6,core_in_core,R224,1,1.0
+4 Dense MiniLM-L6,core_in_core,R228,1,1.0
+4 Dense MiniLM-L6,core_in_core,R229,34,0.029411764705882353
+4 Dense MiniLM-L6,core_in_core,R230,52,0.019230769230769232
+4 Dense MiniLM-L6,core_in_core,R234,1,1.0
+4 Dense MiniLM-L6,core_in_core,R236,2,0.5
+4 Dense MiniLM-L6,core_in_core,R238,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R003,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R004,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R008,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R009,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R011,3,0.3333333333333333
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R016,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R017,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R018,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R022,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R024,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R026,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R031,2,0.5
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R032,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R035,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R036,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R038,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R039,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R046,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R047,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R053,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R054,5,0.2
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R055,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R060,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R061,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R063,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R064,2,0.5
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R067,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R069,3,0.3333333333333333
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R071,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R073,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R077,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R078,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R079,4,0.25
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R084,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R086,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R088,2,0.5
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R092,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R093,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R097,2,0.5
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R099,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R101,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R103,2,0.5
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R107,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R109,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R112,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R116,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R118,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R120,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R121,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R125,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R126,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R128,3,0.3333333333333333
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R133,6,0.16666666666666666
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R135,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R137,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R140,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R141,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R142,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R146,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R148,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R150,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R154,3,0.3333333333333333
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R156,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R158,4,0.25
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R160,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R164,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R165,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R169,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R171,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R172,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R174,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R180,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R181,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R182,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R186,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R188,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R190,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R194,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R196,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R197,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R202,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R205,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R208,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R211,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R213,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R214,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R215,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R219,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R223,2,0.5
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R224,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R228,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R229,18,0.05555555555555555
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R230,56,0.017857142857142856
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R234,1,1.0
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R236,3,0.3333333333333333
+5 Hybrid score 0.15 BM25 + 0.85 BGE,core_in_core,R238,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R003,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R004,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R008,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R009,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R011,2,0.5
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R016,5,0.2
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R017,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R018,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R022,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R024,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R026,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R031,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R032,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R035,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R036,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R038,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R039,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R046,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R047,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R053,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R054,4,0.25
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R055,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R060,2,0.5
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R061,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R063,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R064,2,0.5
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R067,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R069,6,0.16666666666666666
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R071,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R073,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R077,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R078,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R079,3,0.3333333333333333
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R084,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R086,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R088,2,0.5
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R092,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R093,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R097,2,0.5
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R099,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R101,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R103,2,0.5
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R107,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R109,11,0.09090909090909091
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R112,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R116,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R118,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R120,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R121,11,0.09090909090909091
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R125,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R126,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R128,6,0.16666666666666666
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R133,10,0.1
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R135,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R137,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R140,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R141,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R142,4,0.25
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R146,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R148,7,0.14285714285714285
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R150,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R154,7,0.14285714285714285
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R156,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R158,24,0.041666666666666664
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R160,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R164,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R165,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R169,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R171,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R172,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R174,14,0.07142857142857142
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R180,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R181,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R182,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R186,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R188,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R190,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R194,11,0.09090909090909091
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R196,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R197,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R202,10,0.1
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R205,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R208,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R211,10,0.1
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R213,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R214,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R215,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R219,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R223,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R224,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R228,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R229,6,0.16666666666666666
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R230,74,0.013513513513513514
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R234,1,1.0
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R236,3,0.3333333333333333
+6 Hybrid RRF k=60 BM25 + BGE,core_in_core,R238,1,1.0
