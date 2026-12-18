@@ -1,0 +1,45 @@
+question_id,type,gold,chosen,score,phrase,indicator_ok,status,sel,margin,intent_ok,chart,gold_chart
+Q001,value_lookup,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.8473469018936157,renewable energy consumption,True,answerable,select,,True,none,none
+Q002,value_lookup,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.8515343070030212,life expectancy,True,answerable,select,,True,none,none
+Q003,value_lookup,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8258858919143677,Government Effectiveness score,True,answerable,select,,True,none,none
+Q004,value_lookup,SH.DYN.MORT,SH.DYN.MORT,0.8710542321205139,under-5 mortality rate,True,answerable,select,,True,none,none
+Q005,value_lookup,IT.NET.USER.ZS,IT.NET.USER.ZS,0.8031449913978577,share population used Internet,True,answerable,select,,True,none,none
+Q006,latest_value,EN.GHG.CO2.MT.CE.AR5,EN.GHG.CO2.PC.CE.AR5,0.8104329109191895,available figure CO2 emissions,False,answerable,select,,True,none,none
+Q007,latest_value,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8258858919143677,Government Effectiveness score,True,partial,select,,True,none,none
+Q008,latest_value,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.8515343070030212,life expectancy,True,answerable,select,,True,none,none
+Q009,trend,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.8515343070030212,life expectancy,True,answerable,select,,True,line,line
+Q010,trend,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.8473469018936157,renewable energy consumption,True,answerable,select,,True,line,line
+Q011,trend,NY.GDP.MKTP.KD.ZG,NY.GDP.MKTP.KD.ZG,0.8669706583023071,GDP growth,True,answerable,select,,True,line,line
+Q012,trend,SH.DYN.MORT,SH.DYN.MORT,0.8391929864883423,under-5 mortality,True,answerable,select,,True,line,line
+Q013,change,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.7669996023178101,renewable energy share,True,answerable,select,,True,bar,bar
+Q014,change,EN.GHG.CO2.MT.CE.AR5,EN.GHG.CO2.PC.CE.AR5,0.8305171728134155,CO2 emissions,False,answerable,select,,True,bar,bar
+Q015,change,IT.NET.USER.ZS,IT.NET.USER.ZS,0.7742601633071899,Internet usage,True,answerable,select,,True,bar,bar
+Q016,country_comparison,EN.GHG.CO2.MT.CE.AR5,EN.GHG.CO2.PC.CE.AR5,0.8305171728134155,CO2 emissions,False,answerable,select,,True,multi_line,multi_line
+Q017,country_comparison,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.8473469018936157,renewable energy consumption,True,partial,select,,True,multi_line,multi_line
+Q018,country_comparison,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8419796228408813,Government Effectiveness,True,partial,select,,True,multi_line,multi_line
+Q019,country_comparison,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.7506470084190369,life expectancy higher,True,answerable,select,,True,bar,bar
+Q020,multi_country_comparison,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.8515343070030212,life expectancy,True,answerable,select,,True,multi_line,multi_line
+Q021,multi_country_comparison,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8419796228408813,Government Effectiveness,True,answerable,select,,True,multi_line,multi_line
+Q022,multi_country_comparison,SH.DYN.MORT,SH.DYN.MORT,0.8391929864883423,under-5 mortality,True,answerable,select,,True,bar,bar
+Q023,ranking,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.8473469018936157,renewable energy consumption,True,answerable,select,,True,hbar,hbar
+Q024,ranking,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.8515343070030212,life expectancy,True,answerable,select,,True,hbar,hbar
+Q025,ranking,SH.DYN.MORT,SH.DYN.MORT,0.8391929864883423,under-5 mortality,True,answerable,select,,True,hbar,hbar
+Q026,ranking,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8419796228408813,Government Effectiveness,True,answerable,select,,True,hbar,hbar
+Q027,average,SP.DYN.LE00.IN,SP.DYN.LE00.IN,0.8515343070030212,life expectancy,True,answerable,select,,True,line,line
+Q028,average,NY.GDP.MKTP.KD.ZG,NY.GDP.MKTP.KD.ZG,0.8669706583023071,GDP growth,True,answerable,select,,True,line,line
+Q029,definition,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8419796228408813,Government Effectiveness,True,partial,select,,True,none,none
+Q030,definition,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.8047574758529663,renewable energy consumption indicator,True,partial,select,,True,none,none
+Q031,definition,GOV_WGI_VA_EST,GOV_WGI_VA_EST,0.7824934124946594,Voice Accountability,True,partial,select,,True,none,none
+Q032,ambiguous_indicator,EG.FEC.RNEW.ZS,EN.GHG.N2O.PI.MT.CE.AR5,0.7249407768249512,clean energy,False,answerable,select,,True,line,line
+Q033,ambiguous_indicator,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8419796228408813,government effectiveness,True,partial,select,,True,line,line
+Q034,ambiguous_indicator,EG.FEC.RNEW.ZS,,0.7013161182403564,green energy mix,False,no_matching_indicator,select,,True,none,line
+Q035,paraphrase,SP.DYN.LE00.IN,,0.5906080007553101,How long do people live in Spain these days?,False,no_matching_indicator,select,,True,none,none
+Q036,paraphrase,IT.NET.USER.ZS,,0.6047042608261108,fraction online,False,no_matching_indicator,select,,True,none,none
+Q037,paraphrase,SH.DYN.MORT,SH.DYN.MORT,0.8485115170478821,"children five died 1,000 births",True,answerable,select,,True,none,none
+Q038,paraphrase,EN.GHG.CO2.MT.CE.AR5,EN.GHG.CO2.TR.MT.CE.AR5,0.736667811870575,carbon dioxide emit,False,answerable,select,,True,none,none
+Q039,missing_year,GOV_WGI_GE_EST,GOV_WGI_GE_EST,0.8419796228408813,Government Effectiveness,True,no_data,select,,True,none,none
+Q040,missing_year,EG.FEC.RNEW.ZS,EG.FEC.RNEW.ZS,0.8473469018936157,renewable energy consumption,True,no_data,select,,True,none,none
+Q041,missing_year,SI.DST.FRST.20,SI.DST.FRST.20,0.909258246421814,share income went poorest 20%,True,no_data,select,,True,none,none
+Q042,missing_combination,AG.LND.PFLS.HA,AG.LND.PFLS.HA,0.9263218641281128,primary forest lose,True,no_data,select,,True,none,none
+Q043,missing_combination,SP.UWT.TFRT,SP.UWT.TFRT,0.8326870799064636,unmet need contraception,True,no_data,select,,True,none,none
+Q044,out_of_scope,,,0.6601104140281677,stock market return,True,no_matching_indicator,select,,False,none,none
