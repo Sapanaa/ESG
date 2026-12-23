@@ -1,0 +1,68 @@
+query_id,query,gold_indicator_code,acceptable_codes,group,gold_verified
+S001,What share of Brazil's land is covered by forest?,AG.LND.FRST.ZS,,clear,False
+S002,How much of India's land area is used for agriculture?,AG.LND.AGRI.ZS,,clear,False
+S003,What percentage of people in Kenya can access electricity?,EG.ELC.ACCS.ZS,,clear,False
+S004,How much of Germany's electricity comes from coal?,EG.ELC.COAL.ZS,,clear,False
+S005,What proportion of Norway's electricity output is renewable?,EG.ELC.RNEW.ZS,,clear,False
+S006,What was average PM2.5 exposure in India in 2019?,EN.ATM.PM25.MC.M3,,clear,False
+S007,How many mammal species are threatened in Mexico?,EN.MAM.THRD.NO,,clear,False
+S008,What percentage of Spain's territory is protected areas?,ER.PTD.TOTL.ZS,,clear,False
+S009,How stressed are freshwater resources in Italy?,ER.H2O.FWST.ZS,,clear,False
+S010,What share of Japan's GDP goes to research and development?,GB.XPD.RSDV.GD.ZS,,clear,False
+S011,How corrupt is the public sector in Brazil according to the governance scores?,GOV_WGI_CC_EST,,clear,False
+S012,How politically stable is Canada?,GOV_WGI_PV_EST,,clear,False
+S013,How strong is the rule of law in Mexico?,GOV_WGI_RL_EST,,clear,False
+S014,How good is regulatory quality in Kenya?,GOV_WGI_RQ_EST,,clear,False
+S015,How many scientific journal articles did India publish in 2018?,IP.JRN.ARTC.SC,,clear,False
+S016,How many patent applications did Japanese residents file in 2015?,IP.PAT.RESD,,clear,False
+S017,What fraction of Kenyans use the internet?,IT.NET.USER.ZS,,clear,False
+S018,How much value does agriculture add to Brazil's economy as a share of GDP?,NV.AGR.TOTL.ZS,,clear,False
+S019,What is the Gini index for Brazil?,SI.POV.GINI,,clear,False
+S020,What share of national income goes to the poorest fifth in Mexico?,SI.DST.FRST.20,,clear,False
+S021,"How many women sit in Germany's parliament, as a share of seats?",SG.GEN.PARL.ZS,,clear,False
+S022,What is the adult literacy rate in India?,SE.ADT.LITR.ZS,,clear,False
+S023,What is the fertility rate in Japan?,SP.DYN.TFRT.IN,,clear,False
+S024,What proportion of Italy's population is aged 65 or older?,SP.POP.65UP.TO.ZS,,clear,False
+S025,How many hospital beds per thousand people does France have?,SH.MED.BEDS.ZS,,clear,False
+S026,What share of adults in Mexico are overweight?,SH.STA.OWAD.ZS,,clear,False
+S027,What percentage of Kenyans are undernourished?,SN.ITK.DEFC.ZS,,clear,False
+S028,How many people in India have safely managed sanitation?,SH.STA.SMSS.ZS,,clear,False
+S029,What is the unemployment rate in Spain?,SL.UEM.TOTL.ZS,,clear,False
+S030,"What proportion of youth in Italy are not in education, employment or training?",SL.UEM.NEET.ME.ZS,,clear,False
+S031,How much does the government of France spend on education as a share of its budget?,SE.XPD.TOTL.GB.ZS,,clear,False
+S032,What is the population density of Japan?,EN.POP.DNST,,clear,False
+S033,How much did Brazil's economy grow in 2012?,NY.GDP.MKTP.KD.ZG,,clear,False
+S034,What was inflation in Mexico in 2018?,FP.CPI.TOTL.ZG,,clear,False
+S035,What is Canada's population?,SP.POP.TOTL,,clear,False
+S036,How many degree days of heating does Norway need?,EN.CLC.HDDY.XD,,clear,False
+S037,What is the primary school completion rate in Kenya?,SE.PRM.CMPT.ZS,,clear,False
+S038,How large is Canada in square kilometres?,AG.SRF.TOTL.K2,,clear,False
+S039,What is Italy's GDP per capita?,NY.GDP.PCAP.CD,,clear,False
+S040,What is the total size of Japan's economy in current dollars?,NY.GDP.MKTP.CD,,clear,False
+S041,How carbon intensive is Germany's economy per unit of GDP?,EN.GHG.CO2.RT.GDP.KD,EN.GHG.CO2.RT.GDP.PP.KD,clear,False
+S042,How much CO2 does Germany emit?,EN.GHG.CO2.MT.CE.AR5,EN.GHG.CO2.PC.CE.AR5,sibling,False
+S043,How much carbon dioxide does the average person in France emit?,EN.GHG.CO2.PC.CE.AR5,,sibling,False
+S044,"What are Italy's total greenhouse gas emissions, excluding land use?",EN.GHG.ALL.MT.CE.AR5,,sibling,False
+S045,What are Japan's greenhouse gas emissions including land use change?,EN.GHG.ALL.LU.MT.CE.AR5,,sibling,False
+S046,How much methane does Brazil emit?,EN.GHG.CH4.MT.CE.AR5,,sibling,False
+S047,How much methane comes from agriculture in India?,EN.GHG.CH4.AG.MT.CE.AR5,,sibling,False
+S048,What are nitrous oxide emissions from transport in Canada?,EN.GHG.N2O.TR.MT.CE.AR5,,sibling,False
+S049,How have CO2 emissions in Mexico changed relative to 1990?,EN.GHG.CO2.ZG.AR5,,sibling,False
+S050,How much CO2 does the power sector emit in Germany?,EN.GHG.CO2.PI.MT.CE.AR5,,sibling,False
+S051,What is Spain's per capita greenhouse gas output?,EN.GHG.ALL.PC.CE.AR5,,sibling,False
+S052,What is the human capital of Kenya?,NW.HCA.TO,NW.HCA.PC,sibling,False
+S053,What is the produced capital per capita in Japan?,NW.PCA.PC,,sibling,False
+S054,How much wealth in oil does Norway hold?,NW.NCA.SAOI.TO,NW.NCA.SAOI.PC,sibling,False
+S055,How much poverty is there in India?,SI.POV.NAHC,SI.POV.DDAY|SI.POV.UMIC,sibling,False
+S056,What is the stock market return in Spain?,,,no_match,False
+S057,How much does Japan spend on its military?,,,no_match,False
+S058,What is France's public debt?,,,no_match,False
+S059,How happy are people in Norway according to surveys?,,,no_match,False
+S060,How many Olympic medals did Brazil win?,,,no_match,False
+S061,What is the homicide rate in Mexico?,,,no_match,False
+S062,How many tourists visit Italy each year?,,,no_match,False
+S063,What are house prices in Canada?,,,no_match,False
+S064,How many electric cars were sold in Norway?,,,no_match,False
+S065,What is the average broadband speed in Kenya?,,,no_match,False
+S066,What is the corporate tax rate in Germany?,,,no_match,False
+S067,How many people voted in India's last election?,,,no_match,False
