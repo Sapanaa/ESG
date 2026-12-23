@@ -1,0 +1,177 @@
+query_id,query,sentence,phrase,scope,category
+R001,cooling degree days,How has cooling degree days changed in Portugal since 2009?,cooling degree,core,name
+R002,how much air conditioning demand a country has,how much air conditioning demand a country has in Mexico?,air conditioning demand,core,paraphrase
+R005,how well are coastlines protected from flooding and erosion,Can you tell me how well are coastlines protected from flooding and erosion for India?,well coastlines protected flooding erosion,core,paraphrase
+R006,shoreline defences,Compare shoreline defences in Kenya and Canada.,shoreline defences,core,keyword
+R007,heating degree days,Compare heating degree days in Brazil and India.,heating degree,core,name
+R010,number of days with dangerously high heat,"In Japan, number of days with dangerously high heat?",number dangerously high heat,core,paraphrase
+R012,standardised precipitation evapotranspiration index,Show me standardised precipitation evapotranspiration index in France.,standardised precipitation evapotranspiration index,core,name
+R013,drought index,What is the latest drought index for Portugal?,drought index,core,keyword
+R014,how dry or wet is the climate,Tell me how dry or wet is the climate in Spain in 2001.,dry wet climate,core,paraphrase
+R015,bodies of water with good ambient water quality,What was bodies of water with good ambient water quality in Italy between 2016 and 2022?,bodies water good ambient water quality,core,name
+R019,how hot is the ground,Tell me how hot is the ground in France in 2010.,hot ground,core,paraphrase
+R020,land temperature,What was land temperature in Kenya between 2014 and 2022?,land temperature,core,keyword
+R021,population density,Compare population density in Canada and Italy.,population density,core,name
+R023,people per sq km,What was Italy's people per sq km in 2009?,sq km,core,keyword
+R025,is the country running out of water,is the country running out of water in France?,running water,core,paraphrase
+R027,PM2.5 air pollution,Show me PM2.5 air pollution in Germany.,PM2.5 air pollution,core,jargon
+R028,how polluted is the air people breathe,Can you tell me how polluted is the air people breathe for India?,polluted air breathe,core,paraphrase
+R029,air quality exposure,What was air quality exposure in Spain between 2017 and 2022?,air quality exposure,core,keyword
+R030,total greenhouse gas emissions,How has total greenhouse gas emissions changed in Brazil since 2018?,total greenhouse gas emissions,core,name
+R033,greenhouse gas emissions per capita,Show me greenhouse gas emissions per capita in Germany.,greenhouse gas emissions capita,core,name
+R034,how many greenhouse gases does each person cause,how many greenhouse gases does each person cause in Mexico?,greenhouse gases person cause,core,paraphrase
+R037,CH4 emissions,How has CH4 emissions changed in Canada since 2014?,CH4 emissions,core,jargon
+R040,carbon absorbed or released by land use and forests,Tell me carbon absorbed or released by land use and forests in Germany in 2010.,carbon absorbed released land use forests,core,paraphrase
+R041,land use change carbon,What is the latest land use change carbon for Portugal?,land use carbon,core,keyword
+R042,CO2 emissions,How has CO2 emissions changed in Brazil since 2017?,CO2 emissions,core,ambiguous
+R043,carbon dioxide emissions total,Show me carbon dioxide emissions total in Kenya.,carbon dioxide emissions total,core,name
+R044,how much CO2 does the country emit,"In Norway, how much CO2 does the country emit?",CO2 emit,core,paraphrase
+R045,CO2 Mt CO2e,How has CO2 Mt CO2e changed in Japan since 2009?,CO2 Mt CO2e,core,jargon
+R048,per capita carbon,How has per capita carbon changed in France since 2020?,capita carbon,core,keyword
+R049,nitrous oxide emissions,What was nitrous oxide emissions in Portugal between 2001 and 2022?,nitrous oxide emissions,core,name
+R050,N2O emissions,What is the latest N2O emissions for Mexico?,N2O emissions,core,jargon
+R051,laughing gas released by the country,"In Japan, laughing gas released by the country?",laughing gas released,core,paraphrase
+R052,energy intensity of primary energy,How has energy intensity of primary energy changed in Japan since 2008?,energy intensity primary energy,core,name
+R056,how coal dependent is the power grid,Tell me how coal dependent is the power grid in Germany in 2000.,coal dependent power grid,core,paraphrase
+R057,coal power share,What was coal power share in Spain between 2014 and 2022?,coal power share,core,keyword
+R058,renewable electricity output,Compare renewable electricity output in Canada and India.,renewable electricity output,core,name
+R059,how much of the electricity comes from renewables,"In Spain, how much of the electricity comes from renewables?",electricity comes renewables,core,paraphrase
+R062,clean energy,What is the latest clean energy for Spain?,clean energy,core,ambiguous
+R065,net energy imports,How has net energy imports changed in Japan since 2020?,net energy imports,core,name
+R066,how dependent is the country on imported energy,Tell me how dependent is the country on imported energy in Brazil in 2020.,dependent imported energy,core,paraphrase
+R068,fossil fuel energy consumption,What was fossil fuel energy consumption in Italy between 2009 and 2022?,fossil fuel energy consumption,core,name
+R070,fossil fuel dependence,What is the latest fossil fuel dependence for France?,fossil fuel dependence,core,keyword
+R072,how much energy does each person use,Tell me how much energy does each person use in France in 2015.,energy person use,core,paraphrase
+R074,agricultural land,How has agricultural land changed in Portugal since 2018?,agricultural land,core,name
+R075,how much of the country is farmland,how much of the country is farmland in Spain?,farmland,core,paraphrase
+R076,farmland share,Show me farmland share in Germany.,farmland share,core,keyword
+R080,agriculture forestry and fishing value added,What was agriculture forestry and fishing value added in Italy between 2010 and 2022?,agriculture forestry fishing value added,core,name
+R081,how important is farming to the economy,Tell me how important is farming to the economy in Norway in 2013.,important farming,core,paraphrase
+R082,agriculture share of GDP,Show me agriculture share of GDP in Japan.,agriculture share GDP,core,keyword
+R083,tree cover loss,What was tree cover loss in Mexico between 2000 and 2022?,tree cover loss,core,name
+R085,hectares of forest lost,What is the latest hectares of forest lost for India?,hectares forest lost,core,ambiguous
+R087,how forested is the country,how forested is the country in Canada?,forested,core,paraphrase
+R089,primary forest loss,Compare primary forest loss in France and Canada.,primary forest loss,core,name
+R090,destruction of old-growth rainforest,"In India, destruction of old-growth rainforest?",destruction old-growth rainforest,core,paraphrase
+R091,primary forest,Compare primary forest in Portugal and Germany.,primary forest,core,keyword
+R094,endangered animals,What was India's endangered animals in 2001?,endangered animals,core,keyword
+R095,annual freshwater withdrawals,How has annual freshwater withdrawals changed in Germany since 2009?,annual freshwater withdrawals,core,name
+R096,how much freshwater is taken from internal resources,"In Italy, how much freshwater is taken from internal resources?",freshwater taken internal resources,core,paraphrase
+R098,terrestrial and marine protected areas,What is the latest terrestrial and marine protected areas for Canada?,terrestrial marine protected areas,core,name
+R100,protected areas,What is the latest protected areas for Italy?,protected areas,core,keyword
+R102,cost of forest depletion relative to national income,Can you tell me cost of forest depletion relative to national income for Mexico?,cost forest depletion relative national income,core,paraphrase
+R104,adjusted savings natural resources depletion,What is the latest adjusted savings natural resources depletion for Spain?,adjusted savings natural resources depletion,core,name
+R105,cost of using up natural resources relative to income,Tell me cost of using up natural resources relative to income in Canada in 2005.,cost using natural resources relative income,core,paraphrase
+R106,natural resource depletion,Compare natural resource depletion in Japan and Canada.,natural resource depletion,core,keyword
+R108,internet usage,Compare internet usage in Germany and Spain.,internet usage,core,keyword
+R110,how many people have internet access,how many people have internet access in Norway?,internet access,core,paraphrase
+R111,GDP growth,What was GDP growth in Brazil between 2009 and 2022?,GDP growth,core,jargon
+R113,how fast is the economy growing,how fast is the economy growing in Norway?,fast growing,core,paraphrase
+R114,gender parity index school enrollment,Show me gender parity index school enrollment in Kenya.,gender parity index school enrollment,core,name
+R115,are girls and boys equally enrolled in school,are girls and boys equally enrolled in school in France?,girls boys equally enrolled school,core,paraphrase
+R117,seats held by women in national parliaments,How has seats held by women in national parliaments changed in Portugal since 2020?,seats held women national parliaments,core,name
+R119,female representation in national politics,female representation in national politics in Italy?,female representation national politics,core,paraphrase
+R122,gender gap in labour participation,Compare gender gap in labour participation in Italy and Mexico.,gender gap labour participation,core,keyword
+R123,unmet need for contraception,What was Norway's unmet need for contraception in 2016?,unmet need contraception,core,name
+R124,women who want family planning but cannot get it,Tell me women who want family planning but cannot get it in Japan in 2018.,women want family planning cannot get,core,paraphrase
+R127,how well does the government work,Tell me how well does the government work in Spain in 2005.,well government work,core,paraphrase
+R129,regulatory quality,What is the latest regulatory quality for Portugal?,regulatory quality,core,name
+R130,how good are the government's business regulations,Can you tell me how good are the government's business regulations for Spain?,good government business regulations,core,paraphrase
+R131,business regulation quality,Show me business regulation quality in France.,business regulation quality,core,keyword
+R132,voice and accountability,What is the latest voice and accountability for Portugal?,voice accountability,core,name
+R134,democratic participation and freedom of expression,Compare democratic participation and freedom of expression in Mexico and Italy.,democratic participation freedom expression,core,keyword
+R136,how well are economic and social rights fulfilled,Can you tell me how well are economic and social rights fulfilled for Norway?,well economic social rights fulfilled,core,paraphrase
+R138,research and development expenditure,What was France's research and development expenditure in 2000?,research development expenditure,core,name
+R139,how much does the country invest in research,Tell me how much does the country invest in research in Norway in 2010.,invest research,core,paraphrase
+R143,scientific publications,Show me scientific publications in Italy.,scientific publications,core,keyword
+R144,patent applications residents,What was France's patent applications residents in 2015?,patent applications residents,core,name
+R145,how many patents do locals file,how many patents do locals file in Portugal?,patents locals file,core,paraphrase
+R147,control of corruption,What was Spain's control of corruption in 2008?,control corruption,core,name
+R149,public sector corruption,How has public sector corruption changed in Germany since 2010?,public sector corruption,core,keyword
+R151,is the country politically stable,"In Japan, is the country politically stable?",politically stable,core,paraphrase
+R152,risk of political instability and violence,risk of political instability and violence in Norway?,risk political instability violence,core,paraphrase
+R153,rule of law,Compare rule of law in Kenya and Spain.,rule law,core,name
+R155,contract and property rights enforcement,How has contract and property rights enforcement changed in Japan since 2000?,contract property rights enforcement,core,keyword
+R157,more people arriving than leaving,more people arriving than leaving in Italy?,arriving leaving,core,paraphrase
+R159,access to clean fuels and technologies for cooking,How has access to clean fuels and technologies for cooking changed in Mexico since 2013?,access clean fuels technologies cooking,core,name
+R161,clean cooking,Show me clean cooking in Italy.,clean cooking,core,keyword
+R162,access to electricity,What was access to electricity in Mexico between 2009 and 2022?,access electricity,core,name
+R163,how many people have power at home,Can you tell me how many people have power at home for France?,power home,core,paraphrase
+R166,how many people have safe drinking water,"In Italy, how many people have safe drinking water?",safe drinking water,core,paraphrase
+R167,clean water supply,Compare clean water supply in Spain and Brazil.,clean water supply,core,keyword
+R168,safely managed sanitation services,Compare safely managed sanitation services in Spain and Japan.,safely managed sanitation services,core,name
+R170,sanitation access,What is the latest sanitation access for Kenya?,sanitation access,core,keyword
+R173,how long do people live,Can you tell me how long do people live for Italy?,Can you tell me how long do people live for Italy?,core,paraphrase
+R175,fertility rate,How has fertility rate changed in Italy since 2012?,fertility rate,core,name
+R176,how many children do women have on average,Can you tell me how many children do women have on average for Spain?,children women,core,paraphrase
+R177,births per woman,Compare births per woman in Norway and Germany.,births woman,core,keyword
+R178,population ages 65 and above,What is the latest population ages 65 and above for Spain?,population ages above,core,name
+R179,share of elderly people,"In India, share of elderly people?",share elderly,core,paraphrase
+R183,how many adults can read and write,how many adults can read and write in Portugal?,adults read write,core,paraphrase
+R184,literacy,Show me literacy in Portugal.,literacy,core,keyword
+R185,primary school enrollment,What is the latest primary school enrollment for Canada?,primary school enrollment,core,name
+R187,primary enrolment,What was primary enrolment in India between 2017 and 2022?,primary enrolment,core,keyword
+R189,how much of public spending goes to schools,how much of public spending goes to schools in Portugal?,public spending goes schools,core,paraphrase
+R191,wage and salaried workers,Show me wage and salaried workers in Norway.,wage salaried workers,core,name
+R192,how many people work for a wage,how many people work for a wage in Brazil?,work wage,core,paraphrase
+R193,share of employees,Compare share of employees in Brazil and Norway.,share employees,core,keyword
+R195,children in employment,What was Italy's children in employment in 2008?,children employment,core,name
+R198,how many people are working or looking for work,Can you tell me how many people are working or looking for work for Canada?,working looking work,core,paraphrase
+R199,labour participation,Compare labour participation in Italy and Canada.,labour participation,core,keyword
+R200,youth not in education employment or training,Show me youth not in education employment or training in Canada.,youth education employment training,core,name
+R201,NEET rate,What was Kenya's NEET rate in 2017?,NEET rate,core,jargon
+R203,unemployment rate,Compare unemployment rate in India and Germany.,unemployment rate,core,keyword
+R204,how many people are out of work,Tell me how many people are out of work in Mexico in 2014.,Tell me how many people are out of work in Mexico in 2014.,core,paraphrase
+R206,cause of death communicable diseases,What was France's cause of death communicable diseases in 2002?,cause death communicable diseases,core,name
+R207,share of deaths from infectious diseases,Tell me share of deaths from infectious diseases in India in 2012.,share deaths infectious diseases,core,paraphrase
+R209,under-5 mortality rate,Show me under-5 mortality rate in Brazil.,under-5 mortality rate,core,name
+R210,child mortality,How has child mortality changed in Germany since 2003?,child mortality,core,keyword
+R212,children dying per 1000 births,Can you tell me children dying per 1000 births for France?,children dying births,core,paraphrase
+R216,prevalence of overweight adults,How has prevalence of overweight adults changed in Japan since 2016?,prevalence overweight adults,core,name
+R217,obesity rate,Compare obesity rate in Germany and India.,obesity rate,core,keyword
+R218,share of adults who are overweight,Can you tell me share of adults who are overweight for Japan?,share adults overweight,core,paraphrase
+R220,hunger,What was India's hunger in 2006?,hunger,core,keyword
+R221,share of people who do not get enough food,share of people who do not get enough food in Canada?,share get enough food,core,paraphrase
+R222,income share held by lowest 20%,Compare income share held by lowest 20% in Japan and Kenya.,income share held 20%,core,name
+R225,poverty headcount ratio at $3.00 a day,What was Italy's poverty headcount ratio at $3.00 a day in 2013?,poverty headcount ratio $3.00,core,name
+R226,extreme poverty,Show me extreme poverty in Kenya.,extreme poverty,core,ambiguous
+R227,people living on less than three dollars a day,Can you tell me people living on less than three dollars a day for Japan?,three dollars,core,paraphrase
+R231,poverty headcount at national poverty lines,How has poverty headcount at national poverty lines changed in Canada since 2016?,poverty headcount national poverty lines,core,name
+R232,share of people below the official poverty line,Can you tell me share of people below the official poverty line for Italy?,share below official poverty line,core,paraphrase
+R233,national poverty rate,What was France's national poverty rate in 2001?,national poverty rate,core,keyword
+R235,people living on less than 8.30 dollars a day,people living on less than 8.30 dollars a day in Japan?,8.30 dollars,core,paraphrase
+R237,prosperity gap,How has prosperity gap changed in Kenya since 2009?,prosperity gap,core,name
+R239,average shortfall from $28 a day,What was average shortfall from $28 a day in Japan between 2019 and 2022?,shortfall $28,core,jargon
+R240,GDP per capita,What is the latest GDP per capita for Kenya?,GDP capita,extended,name
+R241,average income per citizen of the economy,average income per citizen of the economy in Spain?,income citizen,extended,paraphrase
+R244,total population,How has total population changed in Canada since 2013?,total population,extended,name
+R245,how many people live in the country,Can you tell me how many people live in the country for Canada?,Can you tell me how many people live in the country for Canada?,extended,paraphrase
+R247,inflation rate,What was inflation rate in Canada between 2018 and 2022?,inflation rate,extended,keyword
+R249,greenhouse gas emissions including land use change,What is the latest greenhouse gas emissions including land use change for Canada?,greenhouse gas emissions including land use,extended,name
+R250,carbon intensity of GDP,What is the latest carbon intensity of GDP for Kenya?,carbon intensity GDP,extended,name
+R251,CO2 emitted per dollar of GDP,Can you tell me CO2 emitted per dollar of GDP for Spain?,CO2 emitted dollar GDP,extended,paraphrase
+R252,how much have CO2 emissions changed since 1990,how much have CO2 emissions changed since 1990 in Canada?,CO2 emissions,extended,paraphrase
+R256,primary completion rate,Compare primary completion rate in Spain and Kenya.,primary completion rate,extended,name
+R257,how many children finish primary school,how many children finish primary school in Japan?,children finish primary school,extended,paraphrase
+R260,human capital index plus overall score,What was human capital index plus overall score in Norway between 2017 and 2022?,human capital index plus overall score,extended,name
+R261,national comprehensive wealth,What is the latest national comprehensive wealth for India?,national comprehensive wealth,extended,ambiguous
+R262,produced capital,What was Japan's produced capital in 2010?,produced capital,extended,name
+R263,value of factories machinery and infrastructure,"In Kenya, value of factories machinery and infrastructure?",value factories machinery infrastructure,extended,paraphrase
+R265,methane emissions from agriculture,What was methane emissions from agriculture in Spain between 2009 and 2022?,methane emissions agriculture,extended,name
+R266,CO2 from electricity and heat generation,Tell me CO2 from electricity and heat generation in Norway in 2009.,CO2 electricity heat generation,extended,paraphrase
+R269,timber natural capital,Compare timber natural capital in Portugal and Germany.,timber natural capital,extended,keyword
+R270,value of oil reserves,Tell me value of oil reserves in Kenya in 2020.,value oil reserves,extended,paraphrase
+R272,foreign assets,What is the latest foreign assets for Portugal?,foreign assets,extended,name
+R273,carbon dioxide released by deforestation,"In Portugal, carbon dioxide released by deforestation?",carbon dioxide released deforestation,extended,paraphrase
+R274,stock market return,Show me stock market return in Japan.,stock market return,no_match,keyword
+R276,number of tourists visiting the country,Compare number of tourists visiting the country in Portugal and Canada.,number tourists visiting,no_match,paraphrase
+R277,exports of goods and services,What was Norway's exports of goods and services in 2017?,exports goods services,no_match,keyword
+R279,happiness index,What was Mexico's happiness index in 2019?,happiness index,no_match,keyword
+R280,house prices,What was Germany's house prices in 2000?,house prices,no_match,keyword
+R283,tax revenue,What was tax revenue in Spain between 2012 and 2022?,tax revenue,no_match,keyword
+R284,electric vehicle sales,What is the latest electric vehicle sales for Italy?,electric vehicle sales,no_match,paraphrase
+R286,average internet speed,What was average internet speed in France between 2016 and 2022?,internet speed,no_match,paraphrase
+R288,life satisfaction survey results,What was life satisfaction survey results in Norway between 2017 and 2022?,life satisfaction survey results,no_match,paraphrase
+R289,gender pay gap,How has gender pay gap changed in Japan since 2000?,gender pay gap,no_match,keyword
+R291,cyber attacks,What was France's cyber attacks in 2014?,cyber attacks,no_match,keyword
+R293,average rent for an apartment,Show me average rent for an apartment in India.,rent apartment,no_match,paraphrase

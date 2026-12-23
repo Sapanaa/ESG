@@ -1,0 +1,55 @@
+{
+  "n_answerable": 164,
+  "n_no_match": 12,
+  "strategies": {
+    "phrase": {
+      "top1": 0.78,
+      "top3": 0.89
+    },
+    "sentence": {
+      "top1": 0.787,
+      "top3": 0.884
+    },
+    "mean": {
+      "top1": 0.793,
+      "top3": 0.909
+    }
+  },
+  "chosen_strategy": "mean",
+  "current_policy_equiv_best_m0": {
+    "t": 0.55,
+    "m": 0.0,
+    "selected": 1.0,
+    "silent_wrong": 0.207,
+    "selected_correct": 0.793,
+    "ambiguous": 0.0,
+    "amb_gold_in_top3": 0.0,
+    "wrong_abstain": 0.0,
+    "useful": 0.793,
+    "no_match_answered": 0.917
+  },
+  "chosen": {
+    "t": 0.65,
+    "m": 0.04,
+    "selected": 0.604,
+    "silent_wrong": 0.006,
+    "selected_correct": 0.598,
+    "ambiguous": 0.238,
+    "amb_gold_in_top3": 0.177,
+    "wrong_abstain": 0.159,
+    "useful": 0.774,
+    "no_match_answered": 0.083
+  },
+  "old_threshold_0.7166_m0": {
+    "t": 0.72,
+    "m": 0.0,
+    "selected": 0.585,
+    "silent_wrong": 0.073,
+    "selected_correct": 0.512,
+    "ambiguous": 0.0,
+    "amb_gold_in_top3": 0.0,
+    "wrong_abstain": 0.415,
+    "useful": 0.512,
+    "no_match_answered": 0.0
+  }
+}
