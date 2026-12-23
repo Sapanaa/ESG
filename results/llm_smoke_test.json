@@ -1,0 +1,47 @@
+{
+  "model": "qwen3:8b",
+  "run_at_utc": "2026-12-23T12:44:01+00:00",
+  "checks": {
+    "basic": {
+      "ok": true,
+      "text": "ready",
+      "latency_s": 6.718,
+      "completion_tokens": 2,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "parameters": {
+        "temperature": 0.0,
+        "seed": 42,
+        "num_ctx": 8192,
+        "think": false,
+        "structured": false
+      }
+    },
+    "structured": {
+      "ok": true,
+      "parsed": {
+        "intent": "country_comparison",
+        "countries": [
+          "Portugal",
+          "Spain"
+        ],
+        "start_year": 2010,
+        "end_year": 2023
+      },
+      "latency_s": 3.171
+    },
+    "grounded": {
+      "ok": true,
+      "invented_numbers": [],
+      "answer": "In 2010, Portugal had a renewable energy consumption of 27.8%, while Spain had 14.4%. By 2021, Portugal's renewable energy consumption increased to 32.3%, and Spain's rose to 19.0%. The difference in renewable energy consumption between the two countries in 2021 was 13.3 percentage points.",
+      "latency_s": 6.751,
+      "completion_tokens": 86
+    },
+    "abstention": {
+      "ok": true,
+      "invented_numbers": [],
+      "answer": "The World Bank does not have data on Portugal's Government Effectiveness for 1970. The earliest available year for this indicator is 1996.",
+      "latency_s": 2.58
+    }
+  },
+  "all_ok": true
+}
