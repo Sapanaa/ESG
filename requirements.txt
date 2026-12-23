@@ -1,0 +1,10 @@
+streamlit>=1.68.0
+duckdb>=2.0.1
+pandas>=3.1.2
+plotly>=7.2.0
+pyarrow>=26.0.1
+pydantic>=2.14.4
+rapidfuzz>=3.14.7
+requests>=2.34.2
+scikit-learn>=1.9.1
+sentence-transformers>=6.3.0
