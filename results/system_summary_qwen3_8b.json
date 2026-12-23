@@ -1,0 +1,222 @@
+{
+  "model": "qwen3:8b",
+  "n_questions": 44,
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 42
+  },
+  "systems": {
+    "A": {
+      "answer_correct_strict": [
+        0.068,
+        [
+          0.0,
+          0.159
+        ]
+      ],
+      "answer_correct_lenient": [
+        0.091,
+        [
+          0.023,
+          0.182
+        ]
+      ],
+      "answers_with_unsupported_number_strict": 0.795,
+      "answers_with_unsupported_number_lenient": 0.795,
+      "mean_fact_recall_value_questions": 0.114,
+      "refusal_wording_on_answerable": 3,
+      "llm_errors": 0,
+      "json_invalid": 0,
+      "by_group_lenient": {
+        "abstain": [
+          0.222,
+          9
+        ],
+        "analytic": [
+          0.053,
+          19
+        ],
+        "ranking": [
+          0.0,
+          4
+        ],
+        "values": [
+          0.083,
+          12
+        ]
+      },
+      "abstain_answers_with_unsupported_number": 4,
+      "years_named_non_abstain": "20/32"
+    },
+    "B0": {
+      "answer_correct_strict": [
+        0.477,
+        [
+          0.318,
+          0.614
+        ]
+      ],
+      "answer_correct_lenient": [
+        0.545,
+        [
+          0.386,
+          0.682
+        ]
+      ],
+      "answers_with_unsupported_number_strict": 0.318,
+      "answers_with_unsupported_number_lenient": 0.295,
+      "mean_fact_recall_value_questions": 0.59,
+      "refusal_wording_on_answerable": 3,
+      "llm_errors": 0,
+      "json_invalid": 0,
+      "by_group_lenient": {
+        "abstain": [
+          0.667,
+          9
+        ],
+        "analytic": [
+          0.368,
+          19
+        ],
+        "ranking": [
+          0.75,
+          4
+        ],
+        "values": [
+          0.667,
+          12
+        ]
+      },
+      "abstain_answers_with_unsupported_number": 0,
+      "years_named_non_abstain": "27/32"
+    },
+    "B1": {
+      "answer_correct_strict": [
+        0.477,
+        [
+          0.341,
+          0.614
+        ]
+      ],
+      "answer_correct_lenient": [
+        0.477,
+        [
+          0.341,
+          0.614
+        ]
+      ],
+      "answers_with_unsupported_number_strict": 0.273,
+      "answers_with_unsupported_number_lenient": 0.273,
+      "mean_fact_recall_value_questions": 0.624,
+      "refusal_wording_on_answerable": 0,
+      "llm_errors": 0,
+      "json_invalid": 0,
+      "by_group_lenient": {
+        "abstain": [
+          0.222,
+          9
+        ],
+        "analytic": [
+          0.474,
+          19
+        ],
+        "ranking": [
+          0.5,
+          4
+        ],
+        "values": [
+          0.667,
+          12
+        ]
+      },
+      "abstain_answers_with_unsupported_number": 4,
+      "years_named_non_abstain": "29/32"
+    },
+    "B": {
+      "answer_correct_strict": [
+        0.636,
+        [
+          0.499,
+          0.773
+        ]
+      ],
+      "answer_correct_lenient": [
+        0.636,
+        [
+          0.499,
+          0.773
+        ]
+      ],
+      "answers_with_unsupported_number_strict": 0.114,
+      "answers_with_unsupported_number_lenient": 0.114,
+      "mean_fact_recall_value_questions": 0.702,
+      "refusal_wording_on_answerable": 3,
+      "llm_errors": 0,
+      "json_invalid": 0,
+      "by_group_lenient": {
+        "abstain": [
+          0.667,
+          9
+        ],
+        "analytic": [
+          0.526,
+          19
+        ],
+        "ranking": [
+          1.0,
+          4
+        ],
+        "values": [
+          0.667,
+          12
+        ]
+      },
+      "abstain_answers_with_unsupported_number": 0,
+      "years_named_non_abstain": "26/32"
+    }
+  },
+  "paired_vs_B": {
+    "B minus A (correct_lenient)": [
+      0.545,
+      [
+        0.386,
+        0.705
+      ]
+    ],
+    "B minus A (correct_strict)": [
+      0.568,
+      [
+        0.409,
+        0.727
+      ]
+    ],
+    "B minus B0 (correct_lenient)": [
+      0.091,
+      [
+        0.0,
+        0.205
+      ]
+    ],
+    "B minus B0 (correct_strict)": [
+      0.159,
+      [
+        0.045,
+        0.295
+      ]
+    ],
+    "B minus B1 (correct_lenient)": [
+      0.159,
+      [
+        0.068,
+        0.273
+      ]
+    ],
+    "B minus B1 (correct_strict)": [
+      0.159,
+      [
+        0.068,
+        0.273
+      ]
+    ]
+  }
+}
