@@ -54,9 +54,10 @@ def installed_models() -> list[str]:
         return []
 
 
-def pick_example() -> None:
-    if st.session_state.get("example") != "(choose an example)":
-        st.session_state["question"] = st.session_state["example"]
+def use_example(text: str) -> None:
+    """Button callback: put the example in the question box and run it on the next rerun."""
+    st.session_state["question"] = text
+    st.session_state["auto_run"] = True
 
 
 # ---------------------------------------------------------------- sidebar
@@ -79,11 +80,16 @@ with st.sidebar:
 ui.hero("Ask ESG-GPT", "Ask about World Bank ESG indicators in plain language. The numbers are retrieved and computed by software; "
         "the language model only explains them and never calculates.")
 
-st.selectbox("Examples", ["(choose an example)"] + EXAMPLES, key="example", on_change=pick_example)
 with st.form("ask"):
-    question = st.text_input("Your question", key="question",
+    question = st.text_input("Your question", key="question", label_visibility="collapsed",
                              placeholder="e.g. Compare Portugal and Spain's renewable energy consumption since 2010 as a bar chart")
-    submitted = st.form_submit_button("Ask")
+    submitted = st.form_submit_button("Ask", type="primary")
+submitted = bool(st.session_state.pop("auto_run", False) or submitted)
+
+with st.expander("Try an example question", expanded=not submitted):
+    cols = st.columns(2)
+    for n, ex in enumerate(EXAMPLES):
+        cols[n % 2].button(ex, key=f"ex{n}", on_click=use_example, args=(ex,), use_container_width=True)
 
 if submitted and question.strip():
     selector, parser, builder = components()
@@ -96,12 +102,12 @@ if submitted and question.strip():
     kind, text = STATUS_STYLE[pkg.answerability]
     getattr(st, kind)(f"**{pkg.answerability.replace('_', ' ')}**: {pkg.answerability_reason or text}")
 
-    left, right = st.columns([3, 2])
-    with left:
+    left, right = st.columns([2, 3])
+    with left, st.container(border=True):
         if res.error:
             st.error(f"The model call failed: {res.error}")
         elif res.answer:
-            st.subheader("Answer")
+            st.markdown('<p class="card-title">Answer</p>', unsafe_allow_html=True)
             st.markdown(res.answer)
             g = res.grounding
             if g is not None and g.strict_pass:
@@ -110,7 +116,7 @@ if submitted and question.strip():
                 st.warning("Grounding check: numbers not found in the evidence: "
                            + ", ".join(g.ungrounded + g.rounded) + ". Treat them with caution.")
         else:
-            st.subheader("What the data says")
+            st.markdown('<p class="card-title">What the data says</p>', unsafe_allow_html=True)
             st.caption("Evidence-only mode: facts are listed from the Evidence Package without a model.")
             rows = [{"Country": o.country, "Year": o.year, "Value": o.display} for o in pkg.observations]
             if rows:
@@ -133,41 +139,48 @@ if submitted and question.strip():
             for n in (pkg.statistics.ranking.notes if pkg.statistics.ranking else []):
                 st.caption(n)
 
+    with right, st.container(border=True):
         v = pkg.visualization
-        if v.chart_type != "none":
-            fig = render(v.to_spec())
-            if fig is not None:
-                st.plotly_chart(fig, use_container_width=True)
-                st.caption(f"Chart: {v.chart_type.replace('_', ' ')}"
-                           + (f" (requested: {v.requested_type})" if v.requested_type else "")
-                           + ". Drawn from exactly the values in the evidence.")
+        fig = render(v.to_spec()) if v.chart_type != "none" else None
+        if fig is not None:
+            st.plotly_chart(fig, use_container_width=True)
+            st.caption(f"Chart: {v.chart_type.replace('_', ' ')}"
+                       + (f" (requested: {v.requested_type})" if v.requested_type else "")
+                       + ". Drawn from exactly the values in the evidence.")
         else:
             st.caption("No chart for this question." + (" " + " ".join(v.notes) if v.notes else ""))
 
-    with right:
-        st.subheader("How it was answered")
+    with st.container(border=True):
+        st.markdown('<p class="card-title">How it was answered</p>', unsafe_allow_html=True)
         if pkg.indicator:
             i = pkg.indicator
-            st.markdown(f"**Indicator:** {i.name}  \n`{i.code}`  \n"
-                        f"**Pillar:** {i.pillar or 'not in the ESG Framework'}  \n**Unit:** {i.unit or 'n/a'}")
+            colour = ui.PILLAR_COLOURS.get(i.pillar or "", "#64748B")
+            c1, c2, c3 = st.columns([3, 1, 1])
+            c1.markdown(f"**Indicator**  \n{i.name}  \n`{i.code}`")
+            c2.markdown(f'**Pillar**  \n<span class="chip" style="background:{colour}">{i.pillar or "not in framework"}</span>',
+                        unsafe_allow_html=True)
+            c3.markdown(f"**Unit**  \n{i.unit or 'n/a'}")
         if choice.status == "ambiguous":
-            st.warning("Several indicators fit about equally well. The first was used; the others are shown below.")
+            st.warning("Several indicators fit about equally well. The first was used; the others are listed below.")
         elif choice.status == "abstain":
             st.info("The best match was too weak to use, so no indicator was chosen.")
-        if choice.candidates:
-            st.dataframe(pd.DataFrame([{"Indicator": c["name"], "Code": c["code"], "Score": c["score"]}
-                                       for c in choice.candidates]), hide_index=True)
         for w in pkg.data_quality.warnings:
             st.caption(w)
         for a in pkg.data_quality.ambiguous_countries:
             st.caption(f"Ambiguous country '{a['text']}': {', '.join(a['candidates'])}")
+        if choice.candidates:
+            with st.expander("Other indicators considered"):
+                st.dataframe(pd.DataFrame([{"Indicator": c["name"], "Code": c["code"], "Score": c["score"]}
+                                           for c in choice.candidates]), hide_index=True)
 
-    with st.expander("Evidence given to the model (JSON)"):
-        st.json(pkg.llm_view())
-    with st.expander("Run details"):
-        st.write({"intent": pkg.intent, "countries": [c.name for c in pkg.countries],
-                  "selection": choice.status, "margin": choice.margin, "prompt_version": res.prompt_version,
-                  "timings_s": {k: round(x, 3) for k, x in res.timings_s.items()}, "llm": res.llm})
+    with st.expander("Technical details"):
+        t1, t2 = st.tabs(["Run details", "Evidence given to the model (JSON)"])
+        with t1:
+            st.write({"intent": pkg.intent, "countries": [c.name for c in pkg.countries],
+                      "selection": choice.status, "margin": choice.margin, "prompt_version": res.prompt_version,
+                      "timings_s": {k: round(x, 3) for k, x in res.timings_s.items()}, "llm": res.llm})
+        with t2:
+            st.json(pkg.llm_view())
 elif submitted:
     st.info("Type a question first.")
 

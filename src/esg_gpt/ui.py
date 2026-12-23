@@ -47,6 +47,10 @@ div[data-testid="stDataFrame"] {border-radius: 10px; overflow: hidden;}
 /* pillar chips */
 .chip {display: inline-block; border-radius: 999px; padding: 3px 14px; font-size: .82rem; font-weight: 600; color: #FFFFFF; margin-right: 8px;}
 .footer-note {color: #5B706C; font-size: .82rem; line-height: 1.5;}
+.card-title {font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: #0F766E; margin: 0 0 .4rem 0;}
+.stFormSubmitButton > button {padding: .55rem 2rem; font-weight: 600;}
+div[data-testid="stForm"] {border: none; padding: 0;}
+div[data-testid="stForm"] input {font-size: 1.05rem; padding: .75rem 1rem;}
 </style>
 """
 
@@ -73,6 +77,6 @@ def pillar_chips() -> None:
 
 def footer() -> None:
     st.divider()
-    st.markdown('<p class="footer-note">Source: World Bank Sovereign ESG Data Portal (workbook downloaded 2026-09-10). '
+    st.markdown('<p class="footer-note">Source: World Bank Sovereign ESG Data Portal (workbook dated 2026-09-10). '
                 "Values are shown as published; missing years are never filled in. "
                 "Research prototype, not financial or investment advice.</p>", unsafe_allow_html=True)
