@@ -1,0 +1,21 @@
+{
+  "model": "qwen3:8b",
+  "prompt_version": "answer-v1",
+  "n": 44,
+  "llm_errors": 0,
+  "json_valid": 1.0,
+  "strict_grounding_pass": 1.0,
+  "lenient_grounding_pass": 1.0,
+  "n_with_numbers": 37,
+  "gold_value_in_answer_when_indicator_correct": [
+    8,
+    8
+  ],
+  "median_generate_s": 8.40274960451643,
+  "status_counts": {
+    "answerable": 28,
+    "partial": 7,
+    "no_data": 5,
+    "no_matching_indicator": 4
+  }
+}
