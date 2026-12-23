@@ -1,0 +1,13 @@
+{
+  "qwen3:8b": {
+    "B": {
+      "n": 44,
+      "n_failed": 16,
+      "categories": {
+        "wrong_indicator": 8,
+        "incomplete_or_other": 5,
+        "missed_refusal": 3
+      }
+    }
+  }
+}
